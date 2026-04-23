@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Live AV System — Dashboard</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --bg:        #0d0d0d;
+    --surface:   #161616;
+    --border:    #252525;
+    --text:      #e0e0e0;
+    --muted:     #505050;
+    --techno:    #a855f7;
+    --bollywood: #f59e0b;
+    --jazz:      #22c55e;
+    --edm:       #06b6d4;
+  }
+
+  html, body { height: 100%; overflow: hidden; background: var(--bg); color: var(--text);
+    font-family: 'SF Mono','JetBrains Mono','Fira Code',monospace; font-size: 12px; }
+
+  /* ── Top bar ── */
+  #topbar {
+    height: 36px;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 14px;
+    border-bottom: 1px solid var(--border);
+    flex-shrink: 0;
+  }
+  #topbar h1 { font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+  #conn-pill { display: flex; align-items: center; gap: 6px; font-size: 10px; color: var(--muted); }
+  #conn-dot  { width:7px; height:7px; border-radius:50%; background:#ef4444; transition:background .3s,box-shadow .3s; }
+  #conn-dot.ok { background:#22c55e; box-shadow:0 0 6px #22c55e88; }
+
+  /* ── Timeline bar ── */
+  #timeline {
+    height: 58px;
+    flex-shrink: 0;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 16px;
+  }
+  .tl-time {
+    font-size: 11px;
+    color: var(--muted);
+    white-space: nowrap;
+    min-width: 38px;
+  }
+  #tl-cur { text-align: right; }
+  #tl-dur { text-align: left; }
+
+  #tl-wrap {
+    flex: 1;
+    position: relative;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    user-select: none;
+  }
+  #tl-track {
+    width: 100%;
+    height: 6px;
+    background: var(--border);
+    border-radius: 3px;
+    position: relative;
+    overflow: visible;
+  }
+  #tl-fill {
+    height: 100%;
+    border-radius: 3px;
+    width: 0%;
+    background: var(--edm);
+    transition: width .15s linear, background .4s;
+    pointer-events: none;
+  }
+  /* Switch markers */
+  .tl-marker {
+    position: absolute;
+    top: -8px;
+    width: 2px;
+    height: 22px;
+    border-radius: 1px;
+    transform: translateX(-50%);
+    pointer-events: none;
+    opacity: 0.85;
+  }
+  /* Playhead thumb */
+  #tl-thumb {
+    position: absolute;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 14px; height: 14px;
+    border-radius: 50%;
+    background: var(--edm);
+    box-shadow: 0 0 6px #0008;
+    pointer-events: none;
+    transition: left .15s linear, background .4s;
+    z-index: 2;
+  }
+  /* Genre/position label above thumb */
+  #tl-label {
+    position: absolute;
+    bottom: 100%;
+    left: 0%;
+    transform: translateX(-50%);
+    font-size: 9px;
+    color: var(--muted);
+    white-space: nowrap;
+    margin-bottom: 4px;
+    pointer-events: none;
+    transition: left .15s linear;
+  }
+  /* Hover tooltip */
+  #tl-wrap:hover #tl-thumb { transform: translate(-50%,-50%) scale(1.2); }
+
+  #tl-frame {
+    font-size: 10px;
+    color: var(--muted);
+    white-space: nowrap;
+    min-width: 60px;
+    text-align: right;
+  }
+
+  /* ── 2 × 2 grid ── */
+  #grid {
+    display: grid;
+    grid-template-columns: 1fr 340px;
+    grid-template-rows: 1fr 160px;
+    height: calc(100vh - 36px - 58px);
+    gap: 0;
+  }
+
+  /* ── Top-left: video ── */
+  #video-cell {
+    grid-column: 1; grid-row: 1;
+    background: #000;
+    position: relative;
+    border-right: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    overflow: hidden;
+  }
+  #video-el {
+    width: 100%; height: 100%;
+    object-fit: contain;
+    display: block;
+    opacity: 1;
+    transition: opacity .25s;
+  }
+  #video-placeholder {
+    position: absolute; inset: 0;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    gap: 8px; color: var(--muted); font-size: 12px; pointer-events: none;
+  }
+  #video-placeholder .icon { font-size: 42px; opacity: .15; }
+  #genre-bar {
+    position: absolute; bottom: 0; left: 0; right: 0;
+    height: 3px; background: var(--muted); transition: background .5s;
+  }
+  #video-caption {
+    position: absolute; bottom: 8px; left: 0; right: 0;
+    text-align: center; font-size: 10px; color: rgba(255,255,255,.3);
+    letter-spacing: .05em; pointer-events: none;
+  }
+
+  /* ── Top-right: metrics ── */
+  #metrics-cell {
+    grid-column: 2; grid-row: 1;
+    border-bottom: 1px solid var(--border);
+    overflow-y: auto;
+    padding: 10px;
+    display: flex; flex-direction: column; gap: 8px;
+  }
+
+  /* ── Bottom-left: audio player ── */
+  #audio-cell {
+    grid-column: 1; grid-row: 2;
+    border-right: 1px solid var(--border);
+    display: flex; flex-direction: column; justify-content: center;
+    padding: 12px 16px; gap: 10px;
+    background: var(--surface);
+  }
+
+  /* ── Bottom-right: log + smooth ── */
+  #log-cell {
+    grid-column: 2; grid-row: 2;
+    overflow-y: auto;
+    padding: 10px;
+    display: flex; flex-direction: column; gap: 8px;
+    background: var(--surface);
+  }
+
+  /* ── Cards ── */
+  .card { background: var(--bg); border: 1px solid var(--border); border-radius: 6px; padding: 10px 12px; }
+  .card-label { font-size: 9px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin-bottom: 7px; }
+
+  /* ── Genre / Mood ── */
+  #genre-text { font-size: 30px; font-weight: 700; line-height: 1; letter-spacing: -.02em; transition: color .4s; }
+  #mood-text  { font-size: 12px; color: var(--muted); margin-top: 4px; }
+  #gtzan-text { font-size: 10px; color: var(--muted); margin-top: 2px; }
+
+  /* ── BPM ── */
+  .bpm-row { display: flex; align-items: baseline; gap: 6px; }
+  #bpm-number { font-size: 40px; font-weight: 700; letter-spacing: -.04em; line-height: 1; transition: color .4s; }
+  #tempo-text { font-size: 11px; color: var(--muted); }
+
+  /* ── Confidence ── */
+  .conf-row { display: flex; align-items: center; gap: 8px; }
+  #conf-value { font-size: 18px; font-weight: 600; min-width: 48px; }
+  .conf-track { flex:1; height:7px; background:var(--border); border-radius:4px; overflow:hidden; }
+  #conf-fill  { height:100%; border-radius:4px; width:0%; transition:width .5s,background .5s; }
+
+  /* ── Mel ── */
+  #mel-canvas { width:100%; height:60px; border-radius:4px; display:block; image-rendering:pixelated; background:#000; }
+
+  /* ── Status ── */
+  .st-row { display:flex; align-items:center; gap:6px; margin-bottom:4px; font-size:11px; }
+  .st-dot { width:6px; height:6px; border-radius:50%; background:var(--border); flex-shrink:0; transition:background .3s; }
+  .st-dot.ok  { background:#22c55e; box-shadow:0 0 4px #22c55e88; }
+  .st-dot.err { background:#ef4444; }
+
+  /* ── Audio player ── */
+  #audio-el { display: none; }
+
+  .ap-top { display: flex; align-items: center; gap: 12px; }
+
+  #ap-btn {
+    width: 36px; height: 36px; border-radius: 50%;
+    border: none; cursor: pointer; flex-shrink: 0;
+    background: var(--edm); color: #000;
+    font-size: 14px; display: flex; align-items: center; justify-content: center;
+    transition: background .3s, transform .1s;
+  }
+  #ap-btn:hover  { filter: brightness(1.15); }
+  #ap-btn:active { transform: scale(.95); }
+
+  .ap-info { flex: 1; min-width: 0; }
+  .ap-title { font-size: 11px; color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .ap-time  { font-size: 10px; color: var(--muted); margin-top: 2px; }
+
+  .ap-progress-wrap {
+    position: relative; height: 20px; display: flex; align-items: center; cursor: pointer;
+  }
+  .ap-track {
+    width: 100%; height: 4px; background: var(--border); border-radius: 2px; overflow: hidden;
+  }
+  #ap-fill { height: 100%; width: 0%; background: var(--edm); border-radius: 2px; transition: width .25s linear, background .4s; }
+  /* scrub thumb */
+  .ap-progress-wrap::after {
+    content: '';
+    position: absolute;
+    left: 0; top: 50%; transform: translate(-50%, -50%);
+    width: 10px; height: 10px; border-radius: 50%;
+    background: var(--edm);
+    box-shadow: 0 0 4px #0006;
+    transition: left .25s linear, background .4s;
+    pointer-events: none;
+  }
+  #ap-vol { width: 60px; accent-color: var(--edm); cursor: pointer; }
+
+  /* ── Smoothing dots ── */
+  #smooth-dots { display:flex; gap:4px; flex-wrap:wrap; }
+  .sdot {
+    width:22px; height:22px; border-radius:4px;
+    font-size:8px; font-weight:700; letter-spacing:.02em; text-transform:uppercase;
+    display:flex; align-items:center; justify-content:center;
+    color:#000; background:var(--border); transition:background .3s;
+  }
+
+  /* ── Switch log ── */
+  .sw-entry { border-left:2px solid var(--border); padding-left:7px; margin-bottom:6px; line-height:1.55; }
+  .sw-ts   { font-size:9px; color:var(--muted); }
+  .sw-vid  { font-size:11px; word-break:break-all; }
+  .sw-meta { font-size:9px; color:var(--muted); }
+
+  /* ── Genre colour helpers ── */
+  .g-techno    { color:var(--techno)!important; }
+  .g-bollywood { color:var(--bollywood)!important; }
+  .g-jazz      { color:var(--jazz)!important; }
+  .g-edm       { color:var(--edm)!important; }
+  .bg-techno    { background:var(--techno)!important; }
+  .bg-bollywood { background:var(--bollywood)!important; }
+  .bg-jazz      { background:var(--jazz)!important; }
+  .bg-edm       { background:var(--edm)!important; }
+</style>
+</head>
+<body>
+
+<!-- Top bar -->
+<div id="topbar">
+  <h1>&#9654; Live AV System</h1>
+  <div id="conn-pill"><div id="conn-dot"></div><span id="conn-label">Connecting…</span></div>
+</div>
+
+<!-- Full-width song timeline -->
+<div id="timeline">
+  <span class="tl-time" id="tl-cur">0:00</span>
+  <div id="tl-wrap">
+    <div id="tl-track">
+      <div id="tl-fill"></div>
+      <!-- switch markers injected by JS -->
+      <div id="tl-thumb"></div>
+      <div id="tl-label"></div>
+    </div>
+  </div>
+  <span class="tl-time" id="tl-dur">—</span>
+  <span id="tl-frame">frame —</span>
+</div>
+
+<div id="grid">
+
+  <!-- Top-left: video -->
+  <div id="video-cell">
+    <video id="video-el" autoplay loop muted playsinline></video>
+    <div id="video-placeholder">
+      <span class="icon">&#9654;</span>
+      <span>Waiting for first switch…</span>
+    </div>
+    <div id="genre-bar"></div>
+    <div id="video-caption"></div>
+  </div>
+
+  <!-- Top-right: metrics -->
+  <div id="metrics-cell">
+
+    <div class="card">
+      <div class="card-label">Genre / Mood</div>
+      <div id="genre-text">—</div>
+      <div id="mood-text">—</div>
+      <div id="gtzan-text">gtzan: —</div>
+    </div>
+
+    <div class="card">
+      <div class="card-label">BPM</div>
+      <div class="bpm-row">
+        <div id="bpm-number">—</div>
+        <div id="tempo-text">—</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-label">Confidence</div>
+      <div class="conf-row">
+        <span id="conf-value">—</span>
+        <div class="conf-track"><div id="conf-fill"></div></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-label">Mel Spectrogram (last 2 s)</div>
+      <canvas id="mel-canvas" width="256" height="64"></canvas>
+    </div>
+
+    <div class="card">
+      <div class="card-label">Pipeline Status</div>
+      <div class="st-row"><div class="st-dot" id="sd-pipeline"></div><span id="sl-pipeline">Waiting…</span></div>
+      <div class="st-row"><div class="st-dot" id="sd-ndi"></div><span id="sl-ndi">NDI</span></div>
+      <div class="st-row"><div class="st-dot" id="sd-classifier"></div><span id="sl-classifier">Classifier</span></div>
+      <div class="st-row"><div class="st-dot" id="sd-video"></div><span id="sl-video">Video</span></div>
+      <div class="st-row"><div class="st-dot" id="sd-bpm"></div><span id="sl-bpm">BPM</span></div>
+    </div>
+
+  </div>
+
+  <!-- Bottom-left: audio player -->
+  <div id="audio-cell">
+    <audio id="audio-el" preload="auto">
+      <source src="/audio/test_song.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="card-label" style="margin-bottom:0">Now Playing</div>
+
+    <div class="ap-top">
+      <button id="ap-btn" title="Play / Pause">&#9654;</button>
+      <div class="ap-info">
+        <div class="ap-title">test_song.mp3</div>
+        <div class="ap-time"><span id="ap-cur">0:00</span> / <span id="ap-dur">—</span></div>
+      </div>
+      <input id="ap-vol" type="range" min="0" max="1" step="0.02" value="0.8" title="Volume">
+    </div>
+
+    <div class="ap-progress-wrap" id="ap-progress-wrap">
+      <div class="ap-track"><div id="ap-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- Bottom-right: switch log + smoothing -->
+  <div id="log-cell">
+
+    <div class="card-label" style="margin-bottom:0">Smoothing Window</div>
+    <div id="smooth-dots"></div>
+
+    <div class="card-label" style="margin-top:6px;margin-bottom:0">Switch Log</div>
+    <div id="switch-log" style="font-size:11px;color:var(--muted)">No switches yet</div>
+
+  </div>
+
+</div><!-- /grid -->
+
+<script>
+// ── WebSocket ────────────────────────────────────────────────────────────────
+let ws, reconnectTimer;
+function connect() {
+  if (ws) try { ws.close(); } catch(_) {}
+  ws = new WebSocket(`ws://${location.host}/ws`);
+  ws.onopen    = () => { clearTimeout(reconnectTimer); setConn(true); };
+  ws.onmessage = e  => { try { render(JSON.parse(e.data)); } catch(err) { console.error(err); } };
+  ws.onclose   = ()  => { setConn(false); reconnectTimer = setTimeout(connect, 2000); };
+  ws.onerror   = ()  => ws.close();
+}
+function setConn(ok) {
+  document.getElementById("conn-dot").className  = ok ? "ok" : "";
+  document.getElementById("conn-label").textContent = ok ? "Live" : "Reconnecting…";
+}
+
+// ── Genre helpers ────────────────────────────────────────────────────────────
+const GC  = {Techno:"g-techno",Bollywood:"g-bollywood",Jazz:"g-jazz",EDM:"g-edm"};
+const GBG = {Techno:"bg-techno",Bollywood:"bg-bollywood",Jazz:"bg-jazz",EDM:"bg-edm"};
+const GCOL= {Techno:"var(--techno)",Bollywood:"var(--bollywood)",Jazz:"var(--jazz)",EDM:"var(--edm)"};
+
+// ── Video ────────────────────────────────────────────────────────────────────
+const videoEl   = document.getElementById("video-el");
+const placeholder = document.getElementById("video-placeholder");
+const captionEl = document.getElementById("video-caption");
+const genreBarEl= document.getElementById("genre-bar");
+let   currentVideoSrc = "";
+
+function switchVideo(filename, genre) {
+  if (!filename) return;
+  const newSrc = `/videos/${filename}`;
+  if (newSrc === currentVideoSrc) return;
+  currentVideoSrc = newSrc;
+
+  videoEl.style.opacity = "0";
+  setTimeout(() => {
+    videoEl.src = newSrc;
+    videoEl.load();
+    videoEl.play().catch(() => {});
+    videoEl.style.opacity = "1";
+    placeholder.style.display = "none";
+    captionEl.textContent = filename;
+  }, 250);
+
+  genreBarEl.style.background = GCOL[genre] || "var(--muted)";
+  // tint the audio player accent to match genre
+  const col = GCOL[genre] || "var(--edm)";
+  document.getElementById("ap-fill").style.background = col;
+  document.getElementById("ap-btn").style.background  = col;
+  document.getElementById("ap-vol").style.accentColor = col;
+  apThumbEl().style.background = col;
+}
+
+// ── Mel spectrogram ──────────────────────────────────────────────────────────
+const melCanvas = document.getElementById("mel-canvas");
+const melCtx    = melCanvas.getContext("2d");
+
+function viridis(v) {
+  const s = [[0,[68,1,84]],[.25,[59,82,139]],[.5,[33,145,140]],[.75,[94,201,98]],[1,[253,231,37]]];
+  for (let i=1;i<s.length;i++){
+    const [t1,c1]=s[i-1],[t2,c2]=s[i];
+    if(v<=t2){const f=(v-t1)/(t2-t1);return c1.map((ch,j)=>Math.round(ch+f*(c2[j]-ch)));}
+  }
+  return s.at(-1)[1];
+}
+function drawMel(rows) {
+  if (!rows||!rows.length) return;
+  const H=rows.length,W=rows[0].length;
+  melCanvas.width=W; melCanvas.height=H;
+  const img=melCtx.createImageData(W,H);
+  let mn=Infinity,mx=-Infinity;
+  for(const r of rows) for(const v of r){if(v<mn)mn=v;if(v>mx)mx=v;}
+  const rng=mx-mn||1;
+  for(let y=0;y<H;y++){
+    const row=rows[H-1-y];
+    for(let x=0;x<W;x++){
+      const [r,g,b]=viridis((row[x]-mn)/rng),i=(y*W+x)*4;
+      img.data[i]=r;img.data[i+1]=g;img.data[i+2]=b;img.data[i+3]=255;
+    }
+  }
+  melCtx.putImageData(img,0,0);
+}
+
+// ── Audio player ─────────────────────────────────────────────────────────────
+const audioEl   = document.getElementById("audio-el");
+const apBtn     = document.getElementById("ap-btn");
+const apFill    = document.getElementById("ap-fill");
+const apCur     = document.getElementById("ap-cur");
+const apDur     = document.getElementById("ap-dur");
+const apVolEl   = document.getElementById("ap-vol");
+const apWrap    = document.getElementById("ap-progress-wrap");
+
+// helper: get the CSS ::after pseudo-thumb (approximated via inline style trick)
+// We use a data-left attribute on the wrapper and update it via JS + CSS var
+function apThumbEl() {
+  // We can't style ::after from JS directly, so we keep state via CSS var on wrapper
+  return { style: { background: "" } }; // no-op placeholder; thumb colour done via CSS var
+}
+
+// Update the progress-wrap::after left position via CSS custom property
+function setThumbPct(pct) {
+  apWrap.style.setProperty("--thumb-pct", pct.toFixed(2) + "%");
+}
+
+// Override ::after position with a real inline span instead of pseudo-element
+// (pseudo-elements can't be styled from JS — replace with a <span>)
+const thumbSpan = document.createElement("span");
+thumbSpan.style.cssText =
+  "position:absolute;top:50%;transform:translate(-50%,-50%);" +
+  "width:10px;height:10px;border-radius:50%;pointer-events:none;" +
+  "background:var(--edm);box-shadow:0 0 4px #0006;transition:left .25s linear,background .4s;";
+apWrap.style.position = "relative";
+apWrap.appendChild(thumbSpan);
+// Remove the CSS ::after now that we have a real span
+const style = document.createElement("style");
+style.textContent = ".ap-progress-wrap::after { display:none!important; }";
+document.head.appendChild(style);
+
+function updateAudioUI() {
+  const d = audioEl.duration || 0;
+  const c = audioEl.currentTime || 0;
+  const pct = d ? (c / d) * 100 : 0;
+  apFill.style.width   = pct.toFixed(2) + "%";
+  thumbSpan.style.left = pct.toFixed(2) + "%";
+  apCur.textContent = fmt(c);
+  apDur.textContent = d ? fmt(d) : "—";
+  apBtn.textContent = audioEl.paused ? "▶" : "⏸";
+}
+
+function fmt(s) {
+  const m = Math.floor(s / 60), sec = Math.floor(s % 60);
+  return `${m}:${String(sec).padStart(2,"0")}`;
+}
+
+audioEl.volume = parseFloat(apVolEl.value);
+audioEl.addEventListener("timeupdate",  updateAudioUI);
+audioEl.addEventListener("loadedmetadata", updateAudioUI);
+audioEl.addEventListener("play",  updateAudioUI);
+audioEl.addEventListener("pause", updateAudioUI);
+
+apBtn.addEventListener("click", () => {
+  if (audioEl.paused) audioEl.play().catch(()=>{});
+  else audioEl.pause();
+});
+
+apVolEl.addEventListener("input", () => { audioEl.volume = parseFloat(apVolEl.value); });
+
+// Seek on click
+apWrap.addEventListener("click", e => {
+  const rect = apWrap.getBoundingClientRect();
+  const pct  = (e.clientX - rect.left) / rect.width;
+  if (audioEl.duration) audioEl.currentTime = pct * audioEl.duration;
+});
+
+// Auto-play once user has interacted (browser autoplay policy)
+document.addEventListener("click", () => {
+  if (audioEl.paused && audioEl.readyState >= 2) audioEl.play().catch(()=>{});
+}, { once: true });
+
+// Try immediate autoplay (works in many browsers with muted=false for audio)
+audioEl.play().catch(() => {
+  // Browser blocked autoplay — user will need to click once
+  apBtn.textContent = "▶";
+});
+
+// ── Main render ──────────────────────────────────────────────────────────────
+function render(d) {
+  switchVideo(d.current_video, d.genre);
+
+  // Genre
+  const ge = document.getElementById("genre-text");
+  ge.textContent = d.genre || "—";
+  ge.className = GC[d.genre] || "";
+  document.getElementById("mood-text").textContent  = d.mood || "—";
+  document.getElementById("gtzan-text").textContent = d.gtzan_label ? `gtzan: ${d.gtzan_label}` : "gtzan: —";
+
+  // BPM
+  const be = document.getElementById("bpm-number");
+  be.textContent = d.bpm ? Math.round(d.bpm) : "—";
+  be.className   = GC[d.genre] || "";
+  document.getElementById("tempo-text").textContent = d.tempo || "—";
+
+  // Confidence
+  const c = d.confidence ?? 0;
+  document.getElementById("conf-value").textContent = d.confidence != null ? (c*100).toFixed(1)+"%" : "—";
+  const fill = document.getElementById("conf-fill");
+  fill.style.width      = (c*100).toFixed(1)+"%";
+  fill.style.background = c>=.80?"#22c55e":c>=.50?"#f97316":"#ef4444";
+
+  // Mel
+  if (d.mel_rows) drawMel(d.mel_rows);
+
+  // Status
+  const st = d.status || {};
+  setSt("pipeline",  !!st.running,    st.running?"Running":"Stopped");
+  setSt("ndi",       !!st.ndi,        st.ndi?"NDI live":"Mock audio");
+  setSt("classifier",true,            "Classifier");
+  setSt("video",     !!st.vlc,        st.vlc?"Video playing":"Video idle");
+  setSt("bpm",       !!st.bpm,        st.bpm?`BPM ${Math.round(d.bpm||0)}`:"BPM idle");
+
+  // Smoothing dots
+  const sde = document.getElementById("smooth-dots");
+  sde.innerHTML = "";
+  const win = d.smoothing_window || [];
+  for (let i=0;i<10;i++){
+    const g=win[i]||null;
+    const dot=document.createElement("div");
+    dot.className="sdot"+(g?" "+GBG[g]:"");
+    dot.textContent=g?g.slice(0,3).toUpperCase():"—";
+    sde.appendChild(dot);
+  }
+
+  // Switch log
+  const sl = d.switch_log || [];
+  const logEl = document.getElementById("switch-log");
+  if (!sl.length) return;
+  logEl.innerHTML="";
+  for (const e of [...sl].reverse()){
+    const div=document.createElement("div");
+    div.className="sw-entry";
+    const ts=e.ts?new Date(e.ts).toLocaleTimeString():"";
+    const vid=(e.video||"—").split("/").pop();
+    div.innerHTML=
+      `<div class="sw-ts">${ts}</div>`+
+      `<div class="sw-vid ${GC[e.genre]||""}">${vid}</div>`+
+      `<div class="sw-meta">${e.genre||""} · ${e.mood||""} · ${e.bpm?Math.round(e.bpm)+" bpm":""}</div>`;
+    logEl.appendChild(div);
+  }
+}
+
+function setSt(key,ok,label){
+  const d=document.getElementById(`sd-${key}`),l=document.getElementById(`sl-${key}`);
+  if(d) d.className="st-dot "+(ok?"ok":"err");
+  if(l) l.textContent=label;
+}
+
+// ── Timeline ─────────────────────────────────────────────────────────────────
+const tlWrap  = document.getElementById("tl-wrap");
+const tlTrack = document.getElementById("tl-track");
+const tlFill  = document.getElementById("tl-fill");
+const tlThumb = document.getElementById("tl-thumb");
+const tlLabel = document.getElementById("tl-label");
+const tlCur   = document.getElementById("tl-cur");
+const tlDur   = document.getElementById("tl-dur");
+const tlFrame = document.getElementById("tl-frame");
+
+let tlDuration = 0;
+let switchMarkers = [];   // [{pct, genre, video}]
+
+function fmtTime(s) {
+  const m = Math.floor(s / 60), sec = Math.floor(s % 60);
+  return `${m}:${String(sec).padStart(2,"0")}`;
+}
+
+function updateTimeline(pos, dur, genre, frame) {
+  if (dur > 0 && tlDuration === 0) {
+    tlDuration = dur;
+    tlDur.textContent = fmtTime(dur);
+  }
+  const pct = dur > 0 ? Math.min((pos / dur) * 100, 100) : 0;
+  tlFill.style.width  = pct.toFixed(2) + "%";
+  tlThumb.style.left  = pct.toFixed(2) + "%";
+  tlLabel.style.left  = pct.toFixed(2) + "%";
+  tlCur.textContent   = fmtTime(pos);
+  tlLabel.textContent = fmtTime(pos);
+  tlFrame.textContent = `frame ${frame || "—"}`;
+
+  // Tint fill + thumb to current genre colour
+  const col = GCOL[genre] || "var(--edm)";
+  tlFill.style.background  = col;
+  tlThumb.style.background = col;
+}
+
+function addSwitchMarker(pct, genre, video) {
+  // Don't duplicate if already marked at this pct (±0.3%)
+  if (switchMarkers.some(m => Math.abs(m.pct - pct) < 0.3)) return;
+  switchMarkers.push({pct, genre, video});
+
+  const el = document.createElement("div");
+  el.className = "tl-marker";
+  el.style.left       = pct.toFixed(2) + "%";
+  el.style.background = GCOL[genre] || "var(--muted)";
+  el.title = `${fmtTime(tlDuration * pct / 100)} — ${video || genre}`;
+  tlTrack.appendChild(el);
+}
+
+// Seek on click or drag
+let seeking = false;
+
+function seekFromEvent(e) {
+  const rect = tlWrap.getBoundingClientRect();
+  const pct  = Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width));
+  const pos  = pct * tlDuration;
+  if (!pos && !tlDuration) return;
+
+  // Update audio element in sync
+  if (audioEl.duration) audioEl.currentTime = pos;
+
+  // Send seek to pipeline backend
+  if (ws && ws.readyState === WebSocket.OPEN) {
+    ws.send(JSON.stringify({type: "seek", position: pos}));
+  }
+}
+
+tlWrap.addEventListener("mousedown", e => { seeking = true; seekFromEvent(e); });
+document.addEventListener("mousemove", e => { if (seeking) seekFromEvent(e); });
+document.addEventListener("mouseup",   () => { seeking = false; });
+tlWrap.addEventListener("click", seekFromEvent);
+
+// ── Hook into existing render for timeline updates ───────────────────────────
+const _origRender = render;
+render = function(d) {
+  _origRender(d);
+  updateTimeline(d.song_position || 0, d.song_duration || 0, d.genre, d.frame);
+  if (d.switched && d.song_duration > 0) {
+    const pct = (d.song_position / d.song_duration) * 100;
+    addSwitchMarker(pct, d.stable_genre || d.genre, d.current_video);
+  }
+};
+
+connect();
+</script>
+</body>
+</html>

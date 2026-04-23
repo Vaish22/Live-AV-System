@@ -1,0 +1,1106 @@
+{
+  "techno_dark_slow.mp4": {
+    "prompt": "cinematic video loop, industrial techno aesthetic, high contrast, dark atmosphere, dark minimal techno visuals, slow brooding movement, deep shadows, industrial concrete textures, low red lighting, slow graceful motion, long exposure trails, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+    "negative_prompt": "text, watermark, logo, subtitles, talking heads, faces, photorealistic people, low quality, blurry, artifacts, static image, letterbox, black bars",
+    "runway_payload": {
+      "model": "gen3a_turbo",
+      "promptText": "cinematic video loop, industrial techno aesthetic, high contrast, dark atmosphere, dark minimal techno visuals, slow brooding movement, deep shadows, industrial concrete textures, low red lighting, slow graceful motion, long exposure trails, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+      "duration": 20,
+      "ratio": "1280:768",
+      "watermark": false
+    },
+    "sd_video_params": {
+      "width": 1920,
+      "height": 1080,
+      "num_frames": 25,
+      "fps": 25,
+      "motion_bucket_id": 127,
+      "noise_aug_strength": 0.02
+    },
+    "genre": "Techno",
+    "mood": "dark",
+    "tempo": "slow",
+    "bpm": 85
+  },
+  "techno_dark_medium.mp4": {
+    "prompt": "cinematic video loop, industrial techno aesthetic, high contrast, dark atmosphere, dark techno visuals, pulsing mechanical rhythms, medium pace, metallic surfaces, monochrome strobes, steady rhythmic motion, smooth transitions, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+    "negative_prompt": "text, watermark, logo, subtitles, talking heads, faces, photorealistic people, low quality, blurry, artifacts, static image, letterbox, black bars",
+    "runway_payload": {
+      "model": "gen3a_turbo",
+      "promptText": "cinematic video loop, industrial techno aesthetic, high contrast, dark atmosphere, dark techno visuals, pulsing mechanical rhythms, medium pace, metallic surfaces, monochrome strobes, steady rhythmic motion, smooth transitions, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+      "duration": 20,
+      "ratio": "1280:768",
+      "watermark": false
+    },
+    "sd_video_params": {
+      "width": 1920,
+      "height": 1080,
+      "num_frames": 25,
+      "fps": 25,
+      "motion_bucket_id": 127,
+      "noise_aug_strength": 0.02
+    },
+    "genre": "Techno",
+    "mood": "dark",
+    "tempo": "medium",
+    "bpm": 110
+  },
+  "techno_dark_fast.mp4": {
+    "prompt": "cinematic video loop, industrial techno aesthetic, high contrast, dark atmosphere, dark high-energy techno visuals, rapid strobing, industrial chaos, black and red palette, fast hypnotic geometry, rapid dynamic motion, sharp cuts and energy, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+    "negative_prompt": "text, watermark, logo, subtitles, talking heads, faces, photorealistic people, low quality, blurry, artifacts, static image, letterbox, black bars",
+    "runway_payload": {
+      "model": "gen3a_turbo",
+      "promptText": "cinematic video loop, industrial techno aesthetic, high contrast, dark atmosphere, dark high-energy techno visuals, rapid strobing, industrial chaos, black and red palette, fast hypnotic geometry, rapid dynamic motion, sharp cuts and energy, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+      "duration": 20,
+      "ratio": "1280:768",
+      "watermark": false
+    },
+    "sd_video_params": {
+      "width": 1920,
+      "height": 1080,
+      "num_frames": 25,
+      "fps": 25,
+      "motion_bucket_id": 127,
+      "noise_aug_strength": 0.02
+    },
+    "genre": "Techno",
+    "mood": "dark",
+    "tempo": "fast",
+    "bpm": 145
+  },
+  "techno_energetic_slow.mp4": {
+    "prompt": "cinematic video loop, industrial techno aesthetic, high contrast, dark atmosphere, energetic minimal techno visuals, slow building tension, neon grid lines, electric blue on black, slow graceful motion, long exposure trails, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+    "negative_prompt": "text, watermark, logo, subtitles, talking heads, faces, photorealistic people, low quality, blurry, artifacts, static image, letterbox, black bars",
+    "runway_payload": {
+      "model": "gen3a_turbo",
+      "promptText": "cinematic video loop, industrial techno aesthetic, high contrast, dark atmosphere, energetic minimal techno visuals, slow building tension, neon grid lines, electric blue on black, slow graceful motion, long exposure trails, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+      "duration": 20,
+      "ratio": "1280:768",
+      "watermark": false
+    },
+    "sd_video_params": {
+      "width": 1920,
+      "height": 1080,
+      "num_frames": 25,
+      "fps": 25,
+      "motion_bucket_id": 127,
+      "noise_aug_strength": 0.02
+    },
+    "genre": "Techno",
+    "mood": "energetic",
+    "tempo": "slow",
+    "bpm": 88
+  },
+  "techno_energetic_medium.mp4": {
+    "prompt": "cinematic video loop, industrial techno aesthetic, high contrast, dark atmosphere, energetic techno visuals, electric arcs and sparks, medium pace rhythmic cuts, cyan and magenta neon, steady rhythmic motion, smooth transitions, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+    "negative_prompt": "text, watermark, logo, subtitles, talking heads, faces, photorealistic people, low quality, blurry, artifacts, static image, letterbox, black bars",
+    "runway_payload": {
+      "model": "gen3a_turbo",
+      "promptText": "cinematic video loop, industrial techno aesthetic, high contrast, dark atmosphere, energetic techno visuals, electric arcs and sparks, medium pace rhythmic cuts, cyan and magenta neon, steady rhythmic motion, smooth transitions, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+      "duration": 20,
+      "ratio": "1280:768",
+      "watermark": false
+    },
+    "sd_video_params": {
+      "width": 1920,
+      "height": 1080,
+      "num_frames": 25,
+      "fps": 25,
+      "motion_bucket_id": 127,
+      "noise_aug_strength": 0.02
+    },
+    "genre": "Techno",
+    "mood": "energetic",
+    "tempo": "medium",
+    "bpm": 115
+  },
+  "techno_energetic_fast.mp4": {
+    "prompt": "cinematic video loop, industrial techno aesthetic, high contrast, dark atmosphere, high-energy techno visuals, rapid geometric explosions, 140 BPM flashes, electric white on black, rapid dynamic motion, sharp cuts and energy, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+    "negative_prompt": "text, watermark, logo, subtitles, talking heads, faces, photorealistic people, low quality, blurry, artifacts, static image, letterbox, black bars",
+    "runway_payload": {
+      "model": "gen3a_turbo",
+      "promptText": "cinematic video loop, industrial techno aesthetic, high contrast, dark atmosphere, high-energy techno visuals, rapid geometric explosions, 140 BPM flashes, electric white on black, rapid dynamic motion, sharp cuts and energy, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+      "duration": 20,
+      "ratio": "1280:768",
+      "watermark": false
+    },
+    "sd_video_params": {
+      "width": 1920,
+      "height": 1080,
+      "num_frames": 25,
+      "fps": 25,
+      "motion_bucket_id": 127,
+      "noise_aug_strength": 0.02
+    },
+    "genre": "Techno",
+    "mood": "energetic",
+    "tempo": "fast",
+    "bpm": 140
+  },
+  "techno_calm_slow.mp4": {
+    "prompt": "cinematic video loop, industrial techno aesthetic, high contrast, dark atmosphere, calm minimal techno visuals, slow drifting waveforms, deep blue fluid motion, meditative patterns, slow graceful motion, long exposure trails, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+    "negative_prompt": "text, watermark, logo, subtitles, talking heads, faces, photorealistic people, low quality, blurry, artifacts, static image, letterbox, black bars",
+    "runway_payload": {
+      "model": "gen3a_turbo",
+      "promptText": "cinematic video loop, industrial techno aesthetic, high contrast, dark atmosphere, calm minimal techno visuals, slow drifting waveforms, deep blue fluid motion, meditative patterns, slow graceful motion, long exposure trails, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+      "duration": 20,
+      "ratio": "1280:768",
+      "watermark": false
+    },
+    "sd_video_params": {
+      "width": 1920,
+      "height": 1080,
+      "num_frames": 25,
+      "fps": 25,
+      "motion_bucket_id": 127,
+      "noise_aug_strength": 0.02
+    },
+    "genre": "Techno",
+    "mood": "calm",
+    "tempo": "slow",
+    "bpm": 80
+  },
+  "techno_calm_medium.mp4": {
+    "prompt": "cinematic video loop, industrial techno aesthetic, high contrast, dark atmosphere, calm techno visuals, steady pulsing rings, teal gradient backgrounds, hypnotic looping fractals, steady rhythmic motion, smooth transitions, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+    "negative_prompt": "text, watermark, logo, subtitles, talking heads, faces, photorealistic people, low quality, blurry, artifacts, static image, letterbox, black bars",
+    "runway_payload": {
+      "model": "gen3a_turbo",
+      "promptText": "cinematic video loop, industrial techno aesthetic, high contrast, dark atmosphere, calm techno visuals, steady pulsing rings, teal gradient backgrounds, hypnotic looping fractals, steady rhythmic motion, smooth transitions, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+      "duration": 20,
+      "ratio": "1280:768",
+      "watermark": false
+    },
+    "sd_video_params": {
+      "width": 1920,
+      "height": 1080,
+      "num_frames": 25,
+      "fps": 25,
+      "motion_bucket_id": 127,
+      "noise_aug_strength": 0.02
+    },
+    "genre": "Techno",
+    "mood": "calm",
+    "tempo": "medium",
+    "bpm": 108
+  },
+  "techno_calm_fast.mp4": {
+    "prompt": "cinematic video loop, industrial techno aesthetic, high contrast, dark atmosphere, calm fast techno visuals, smooth rapid motion trails, ocean blue palette, flowing geometries, rapid dynamic motion, sharp cuts and energy, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+    "negative_prompt": "text, watermark, logo, subtitles, talking heads, faces, photorealistic people, low quality, blurry, artifacts, static image, letterbox, black bars",
+    "runway_payload": {
+      "model": "gen3a_turbo",
+      "promptText": "cinematic video loop, industrial techno aesthetic, high contrast, dark atmosphere, calm fast techno visuals, smooth rapid motion trails, ocean blue palette, flowing geometries, rapid dynamic motion, sharp cuts and energy, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+      "duration": 20,
+      "ratio": "1280:768",
+      "watermark": false
+    },
+    "sd_video_params": {
+      "width": 1920,
+      "height": 1080,
+      "num_frames": 25,
+      "fps": 25,
+      "motion_bucket_id": 127,
+      "noise_aug_strength": 0.02
+    },
+    "genre": "Techno",
+    "mood": "calm",
+    "tempo": "fast",
+    "bpm": 132
+  },
+  "techno_euphoric_slow.mp4": {
+    "prompt": "cinematic video loop, industrial techno aesthetic, high contrast, dark atmosphere, euphoric minimal techno visuals, slow blooming light orbs, rainbow prismatic effects, gentle pulsing, slow graceful motion, long exposure trails, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+    "negative_prompt": "text, watermark, logo, subtitles, talking heads, faces, photorealistic people, low quality, blurry, artifacts, static image, letterbox, black bars",
+    "runway_payload": {
+      "model": "gen3a_turbo",
+      "promptText": "cinematic video loop, industrial techno aesthetic, high contrast, dark atmosphere, euphoric minimal techno visuals, slow blooming light orbs, rainbow prismatic effects, gentle pulsing, slow graceful motion, long exposure trails, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+      "duration": 20,
+      "ratio": "1280:768",
+      "watermark": false
+    },
+    "sd_video_params": {
+      "width": 1920,
+      "height": 1080,
+      "num_frames": 25,
+      "fps": 25,
+      "motion_bucket_id": 127,
+      "noise_aug_strength": 0.02
+    },
+    "genre": "Techno",
+    "mood": "euphoric",
+    "tempo": "slow",
+    "bpm": 86
+  },
+  "techno_euphoric_medium.mp4": {
+    "prompt": "cinematic video loop, industrial techno aesthetic, high contrast, dark atmosphere, euphoric techno visuals, medium-pace light tunnel, spectrum colour wash, uplifting beam sweeps, steady rhythmic motion, smooth transitions, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+    "negative_prompt": "text, watermark, logo, subtitles, talking heads, faces, photorealistic people, low quality, blurry, artifacts, static image, letterbox, black bars",
+    "runway_payload": {
+      "model": "gen3a_turbo",
+      "promptText": "cinematic video loop, industrial techno aesthetic, high contrast, dark atmosphere, euphoric techno visuals, medium-pace light tunnel, spectrum colour wash, uplifting beam sweeps, steady rhythmic motion, smooth transitions, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+      "duration": 20,
+      "ratio": "1280:768",
+      "watermark": false
+    },
+    "sd_video_params": {
+      "width": 1920,
+      "height": 1080,
+      "num_frames": 25,
+      "fps": 25,
+      "motion_bucket_id": 127,
+      "noise_aug_strength": 0.02
+    },
+    "genre": "Techno",
+    "mood": "euphoric",
+    "tempo": "medium",
+    "bpm": 118
+  },
+  "techno_euphoric_fast.mp4": {
+    "prompt": "cinematic video loop, industrial techno aesthetic, high contrast, dark atmosphere, euphoric peak-time techno visuals, fast laser grids, rainbow confetti particles, ecstatic colour explosion, rapid dynamic motion, sharp cuts and energy, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+    "negative_prompt": "text, watermark, logo, subtitles, talking heads, faces, photorealistic people, low quality, blurry, artifacts, static image, letterbox, black bars",
+    "runway_payload": {
+      "model": "gen3a_turbo",
+      "promptText": "cinematic video loop, industrial techno aesthetic, high contrast, dark atmosphere, euphoric peak-time techno visuals, fast laser grids, rainbow confetti particles, ecstatic colour explosion, rapid dynamic motion, sharp cuts and energy, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+      "duration": 20,
+      "ratio": "1280:768",
+      "watermark": false
+    },
+    "sd_video_params": {
+      "width": 1920,
+      "height": 1080,
+      "num_frames": 25,
+      "fps": 25,
+      "motion_bucket_id": 127,
+      "noise_aug_strength": 0.02
+    },
+    "genre": "Techno",
+    "mood": "euphoric",
+    "tempo": "fast",
+    "bpm": 148
+  },
+  "bollywood_dark_slow.mp4": {
+    "prompt": "cinematic video loop, vibrant Bollywood aesthetic, rich saturated colours, festive atmosphere, dark Bollywood visuals, slow melancholic ghazal mood, deep indigo and burgundy silhouettes, oil-lamp glow, slow graceful motion, long exposure trails, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+    "negative_prompt": "text, watermark, logo, subtitles, talking heads, faces, photorealistic people, low quality, blurry, artifacts, static image, letterbox, black bars",
+    "runway_payload": {
+      "model": "gen3a_turbo",
+      "promptText": "cinematic video loop, vibrant Bollywood aesthetic, rich saturated colours, festive atmosphere, dark Bollywood visuals, slow melancholic ghazal mood, deep indigo and burgundy silhouettes, oil-lamp glow, slow graceful motion, long exposure trails, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+      "duration": 20,
+      "ratio": "1280:768",
+      "watermark": false
+    },
+    "sd_video_params": {
+      "width": 1920,
+      "height": 1080,
+      "num_frames": 25,
+      "fps": 25,
+      "motion_bucket_id": 127,
+      "noise_aug_strength": 0.02
+    },
+    "genre": "Bollywood",
+    "mood": "dark",
+    "tempo": "slow",
+    "bpm": 68
+  },
+  "bollywood_dark_medium.mp4": {
+    "prompt": "cinematic video loop, vibrant Bollywood aesthetic, rich saturated colours, festive atmosphere, dark Bollywood visuals, brooding medium-tempo drama, crimson drapery, intense eye close-ups, shadow play, steady rhythmic motion, smooth transitions, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+    "negative_prompt": "text, watermark, logo, subtitles, talking heads, faces, photorealistic people, low quality, blurry, artifacts, static image, letterbox, black bars",
+    "runway_payload": {
+      "model": "gen3a_turbo",
+      "promptText": "cinematic video loop, vibrant Bollywood aesthetic, rich saturated colours, festive atmosphere, dark Bollywood visuals, brooding medium-tempo drama, crimson drapery, intense eye close-ups, shadow play, steady rhythmic motion, smooth transitions, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+      "duration": 20,
+      "ratio": "1280:768",
+      "watermark": false
+    },
+    "sd_video_params": {
+      "width": 1920,
+      "height": 1080,
+      "num_frames": 25,
+      "fps": 25,
+      "motion_bucket_id": 127,
+      "noise_aug_strength": 0.02
+    },
+    "genre": "Bollywood",
+    "mood": "dark",
+    "tempo": "medium",
+    "bpm": 95
+  },
+  "bollywood_dark_fast.mp4": {
+    "prompt": "cinematic video loop, vibrant Bollywood aesthetic, rich saturated colours, festive atmosphere, dark fast Bollywood visuals, intense action-sequence energy, deep red and black palette, rapid cuts, rapid dynamic motion, sharp cuts and energy, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+    "negative_prompt": "text, watermark, logo, subtitles, talking heads, faces, photorealistic people, low quality, blurry, artifacts, static image, letterbox, black bars",
+    "runway_payload": {
+      "model": "gen3a_turbo",
+      "promptText": "cinematic video loop, vibrant Bollywood aesthetic, rich saturated colours, festive atmosphere, dark fast Bollywood visuals, intense action-sequence energy, deep red and black palette, rapid cuts, rapid dynamic motion, sharp cuts and energy, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+      "duration": 20,
+      "ratio": "1280:768",
+      "watermark": false
+    },
+    "sd_video_params": {
+      "width": 1920,
+      "height": 1080,
+      "num_frames": 25,
+      "fps": 25,
+      "motion_bucket_id": 127,
+      "noise_aug_strength": 0.02
+    },
+    "genre": "Bollywood",
+    "mood": "dark",
+    "tempo": "fast",
+    "bpm": 128
+  },
+  "bollywood_energetic_slow.mp4": {
+    "prompt": "cinematic video loop, vibrant Bollywood aesthetic, rich saturated colours, festive atmosphere, energetic Bollywood visuals, slow vibrant dance pose, golden marigold garlands, bright sari fabrics swirling, slow graceful motion, long exposure trails, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+    "negative_prompt": "text, watermark, logo, subtitles, talking heads, faces, photorealistic people, low quality, blurry, artifacts, static image, letterbox, black bars",
+    "runway_payload": {
+      "model": "gen3a_turbo",
+      "promptText": "cinematic video loop, vibrant Bollywood aesthetic, rich saturated colours, festive atmosphere, energetic Bollywood visuals, slow vibrant dance pose, golden marigold garlands, bright sari fabrics swirling, slow graceful motion, long exposure trails, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+      "duration": 20,
+      "ratio": "1280:768",
+      "watermark": false
+    },
+    "sd_video_params": {
+      "width": 1920,
+      "height": 1080,
+      "num_frames": 25,
+      "fps": 25,
+      "motion_bucket_id": 127,
+      "noise_aug_strength": 0.02
+    },
+    "genre": "Bollywood",
+    "mood": "energetic",
+    "tempo": "slow",
+    "bpm": 72
+  },
+  "bollywood_energetic_medium.mp4": {
+    "prompt": "cinematic video loop, vibrant Bollywood aesthetic, rich saturated colours, festive atmosphere, energetic Bollywood dance visuals, medium-tempo choreography, bright pink and orange palette, festive crowd energy, steady rhythmic motion, smooth transitions, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+    "negative_prompt": "text, watermark, logo, subtitles, talking heads, faces, photorealistic people, low quality, blurry, artifacts, static image, letterbox, black bars",
+    "runway_payload": {
+      "model": "gen3a_turbo",
+      "promptText": "cinematic video loop, vibrant Bollywood aesthetic, rich saturated colours, festive atmosphere, energetic Bollywood dance visuals, medium-tempo choreography, bright pink and orange palette, festive crowd energy, steady rhythmic motion, smooth transitions, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+      "duration": 20,
+      "ratio": "1280:768",
+      "watermark": false
+    },
+    "sd_video_params": {
+      "width": 1920,
+      "height": 1080,
+      "num_frames": 25,
+      "fps": 25,
+      "motion_bucket_id": 127,
+      "noise_aug_strength": 0.02
+    },
+    "genre": "Bollywood",
+    "mood": "energetic",
+    "tempo": "medium",
+    "bpm": 100
+  },
+  "bollywood_energetic_fast.mp4": {
+    "prompt": "cinematic video loop, vibrant Bollywood aesthetic, rich saturated colours, festive atmosphere, high-energy Bollywood item number visuals, fast bhangra moves, electric yellow and cyan costume, rapid crowd cuts, rapid dynamic motion, sharp cuts and energy, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+    "negative_prompt": "text, watermark, logo, subtitles, talking heads, faces, photorealistic people, low quality, blurry, artifacts, static image, letterbox, black bars",
+    "runway_payload": {
+      "model": "gen3a_turbo",
+      "promptText": "cinematic video loop, vibrant Bollywood aesthetic, rich saturated colours, festive atmosphere, high-energy Bollywood item number visuals, fast bhangra moves, electric yellow and cyan costume, rapid crowd cuts, rapid dynamic motion, sharp cuts and energy, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+      "duration": 20,
+      "ratio": "1280:768",
+      "watermark": false
+    },
+    "sd_video_params": {
+      "width": 1920,
+      "height": 1080,
+      "num_frames": 25,
+      "fps": 25,
+      "motion_bucket_id": 127,
+      "noise_aug_strength": 0.02
+    },
+    "genre": "Bollywood",
+    "mood": "energetic",
+    "tempo": "fast",
+    "bpm": 130
+  },
+  "bollywood_calm_slow.mp4": {
+    "prompt": "cinematic video loop, vibrant Bollywood aesthetic, rich saturated colours, festive atmosphere, calm Bollywood visuals, slow romantic scene, misty Himalayan landscape, soft sitar ambience, pastel dawn colours, slow graceful motion, long exposure trails, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+    "negative_prompt": "text, watermark, logo, subtitles, talking heads, faces, photorealistic people, low quality, blurry, artifacts, static image, letterbox, black bars",
+    "runway_payload": {
+      "model": "gen3a_turbo",
+      "promptText": "cinematic video loop, vibrant Bollywood aesthetic, rich saturated colours, festive atmosphere, calm Bollywood visuals, slow romantic scene, misty Himalayan landscape, soft sitar ambience, pastel dawn colours, slow graceful motion, long exposure trails, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+      "duration": 20,
+      "ratio": "1280:768",
+      "watermark": false
+    },
+    "sd_video_params": {
+      "width": 1920,
+      "height": 1080,
+      "num_frames": 25,
+      "fps": 25,
+      "motion_bucket_id": 127,
+      "noise_aug_strength": 0.02
+    },
+    "genre": "Bollywood",
+    "mood": "calm",
+    "tempo": "slow",
+    "bpm": 65
+  },
+  "bollywood_calm_medium.mp4": {
+    "prompt": "cinematic video loop, vibrant Bollywood aesthetic, rich saturated colours, festive atmosphere, calm Bollywood visuals, medium-tempo classical raga, lotus flowers on water, soft gold and green palette, steady rhythmic motion, smooth transitions, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+    "negative_prompt": "text, watermark, logo, subtitles, talking heads, faces, photorealistic people, low quality, blurry, artifacts, static image, letterbox, black bars",
+    "runway_payload": {
+      "model": "gen3a_turbo",
+      "promptText": "cinematic video loop, vibrant Bollywood aesthetic, rich saturated colours, festive atmosphere, calm Bollywood visuals, medium-tempo classical raga, lotus flowers on water, soft gold and green palette, steady rhythmic motion, smooth transitions, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+      "duration": 20,
+      "ratio": "1280:768",
+      "watermark": false
+    },
+    "sd_video_params": {
+      "width": 1920,
+      "height": 1080,
+      "num_frames": 25,
+      "fps": 25,
+      "motion_bucket_id": 127,
+      "noise_aug_strength": 0.02
+    },
+    "genre": "Bollywood",
+    "mood": "calm",
+    "tempo": "medium",
+    "bpm": 90
+  },
+  "bollywood_calm_fast.mp4": {
+    "prompt": "cinematic video loop, vibrant Bollywood aesthetic, rich saturated colours, festive atmosphere, calm fast Bollywood visuals, flowing silk scarves in wind, fluid dance motion, sky blue and white, rapid dynamic motion, sharp cuts and energy, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+    "negative_prompt": "text, watermark, logo, subtitles, talking heads, faces, photorealistic people, low quality, blurry, artifacts, static image, letterbox, black bars",
+    "runway_payload": {
+      "model": "gen3a_turbo",
+      "promptText": "cinematic video loop, vibrant Bollywood aesthetic, rich saturated colours, festive atmosphere, calm fast Bollywood visuals, flowing silk scarves in wind, fluid dance motion, sky blue and white, rapid dynamic motion, sharp cuts and energy, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+      "duration": 20,
+      "ratio": "1280:768",
+      "watermark": false
+    },
+    "sd_video_params": {
+      "width": 1920,
+      "height": 1080,
+      "num_frames": 25,
+      "fps": 25,
+      "motion_bucket_id": 127,
+      "noise_aug_strength": 0.02
+    },
+    "genre": "Bollywood",
+    "mood": "calm",
+    "tempo": "fast",
+    "bpm": 122
+  },
+  "bollywood_euphoric_slow.mp4": {
+    "prompt": "cinematic video loop, vibrant Bollywood aesthetic, rich saturated colours, festive atmosphere, euphoric Bollywood visuals, slow celebration, wedding fireworks, gold and saffron burst, joyful crowd, slow graceful motion, long exposure trails, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+    "negative_prompt": "text, watermark, logo, subtitles, talking heads, faces, photorealistic people, low quality, blurry, artifacts, static image, letterbox, black bars",
+    "runway_payload": {
+      "model": "gen3a_turbo",
+      "promptText": "cinematic video loop, vibrant Bollywood aesthetic, rich saturated colours, festive atmosphere, euphoric Bollywood visuals, slow celebration, wedding fireworks, gold and saffron burst, joyful crowd, slow graceful motion, long exposure trails, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+      "duration": 20,
+      "ratio": "1280:768",
+      "watermark": false
+    },
+    "sd_video_params": {
+      "width": 1920,
+      "height": 1080,
+      "num_frames": 25,
+      "fps": 25,
+      "motion_bucket_id": 127,
+      "noise_aug_strength": 0.02
+    },
+    "genre": "Bollywood",
+    "mood": "euphoric",
+    "tempo": "slow",
+    "bpm": 70
+  },
+  "bollywood_euphoric_medium.mp4": {
+    "prompt": "cinematic video loop, vibrant Bollywood aesthetic, rich saturated colours, festive atmosphere, euphoric Bollywood dance party visuals, medium-tempo dandiya, circular colour spirals, celebratory crowd energy, steady rhythmic motion, smooth transitions, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+    "negative_prompt": "text, watermark, logo, subtitles, talking heads, faces, photorealistic people, low quality, blurry, artifacts, static image, letterbox, black bars",
+    "runway_payload": {
+      "model": "gen3a_turbo",
+      "promptText": "cinematic video loop, vibrant Bollywood aesthetic, rich saturated colours, festive atmosphere, euphoric Bollywood dance party visuals, medium-tempo dandiya, circular colour spirals, celebratory crowd energy, steady rhythmic motion, smooth transitions, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+      "duration": 20,
+      "ratio": "1280:768",
+      "watermark": false
+    },
+    "sd_video_params": {
+      "width": 1920,
+      "height": 1080,
+      "num_frames": 25,
+      "fps": 25,
+      "motion_bucket_id": 127,
+      "noise_aug_strength": 0.02
+    },
+    "genre": "Bollywood",
+    "mood": "euphoric",
+    "tempo": "medium",
+    "bpm": 105
+  },
+  "bollywood_euphoric_fast.mp4": {
+    "prompt": "cinematic video loop, vibrant Bollywood aesthetic, rich saturated colours, festive atmosphere, euphoric peak Bollywood visuals, fast festive beats, holi colour powder explosion, rainbow crowd, pure joy, rapid dynamic motion, sharp cuts and energy, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+    "negative_prompt": "text, watermark, logo, subtitles, talking heads, faces, photorealistic people, low quality, blurry, artifacts, static image, letterbox, black bars",
+    "runway_payload": {
+      "model": "gen3a_turbo",
+      "promptText": "cinematic video loop, vibrant Bollywood aesthetic, rich saturated colours, festive atmosphere, euphoric peak Bollywood visuals, fast festive beats, holi colour powder explosion, rainbow crowd, pure joy, rapid dynamic motion, sharp cuts and energy, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+      "duration": 20,
+      "ratio": "1280:768",
+      "watermark": false
+    },
+    "sd_video_params": {
+      "width": 1920,
+      "height": 1080,
+      "num_frames": 25,
+      "fps": 25,
+      "motion_bucket_id": 127,
+      "noise_aug_strength": 0.02
+    },
+    "genre": "Bollywood",
+    "mood": "euphoric",
+    "tempo": "fast",
+    "bpm": 135
+  },
+  "jazz_dark_slow.mp4": {
+    "prompt": "cinematic video loop, intimate jazz aesthetic, warm analogue film grain, soft lighting, dark slow jazz visuals, late-night smoky club, single spotlight on saxophone, deep blue smoke tendrils, slow graceful motion, long exposure trails, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+    "negative_prompt": "text, watermark, logo, subtitles, talking heads, faces, photorealistic people, low quality, blurry, artifacts, static image, letterbox, black bars",
+    "runway_payload": {
+      "model": "gen3a_turbo",
+      "promptText": "cinematic video loop, intimate jazz aesthetic, warm analogue film grain, soft lighting, dark slow jazz visuals, late-night smoky club, single spotlight on saxophone, deep blue smoke tendrils, slow graceful motion, long exposure trails, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+      "duration": 20,
+      "ratio": "1280:768",
+      "watermark": false
+    },
+    "sd_video_params": {
+      "width": 1920,
+      "height": 1080,
+      "num_frames": 25,
+      "fps": 25,
+      "motion_bucket_id": 127,
+      "noise_aug_strength": 0.02
+    },
+    "genre": "Jazz",
+    "mood": "dark",
+    "tempo": "slow",
+    "bpm": 62
+  },
+  "jazz_dark_medium.mp4": {
+    "prompt": "cinematic video loop, intimate jazz aesthetic, warm analogue film grain, soft lighting, dark medium jazz visuals, noir detective mood, rain on windows, amber lamplight, shadowy upright bass silhouette, steady rhythmic motion, smooth transitions, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+    "negative_prompt": "text, watermark, logo, subtitles, talking heads, faces, photorealistic people, low quality, blurry, artifacts, static image, letterbox, black bars",
+    "runway_payload": {
+      "model": "gen3a_turbo",
+      "promptText": "cinematic video loop, intimate jazz aesthetic, warm analogue film grain, soft lighting, dark medium jazz visuals, noir detective mood, rain on windows, amber lamplight, shadowy upright bass silhouette, steady rhythmic motion, smooth transitions, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+      "duration": 20,
+      "ratio": "1280:768",
+      "watermark": false
+    },
+    "sd_video_params": {
+      "width": 1920,
+      "height": 1080,
+      "num_frames": 25,
+      "fps": 25,
+      "motion_bucket_id": 127,
+      "noise_aug_strength": 0.02
+    },
+    "genre": "Jazz",
+    "mood": "dark",
+    "tempo": "medium",
+    "bpm": 85
+  },
+  "jazz_dark_fast.mp4": {
+    "prompt": "cinematic video loop, intimate jazz aesthetic, warm analogue film grain, soft lighting, dark fast bebop jazz visuals, frantic ink-splash animation, midnight blue and black, rapid note cascades, rapid dynamic motion, sharp cuts and energy, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+    "negative_prompt": "text, watermark, logo, subtitles, talking heads, faces, photorealistic people, low quality, blurry, artifacts, static image, letterbox, black bars",
+    "runway_payload": {
+      "model": "gen3a_turbo",
+      "promptText": "cinematic video loop, intimate jazz aesthetic, warm analogue film grain, soft lighting, dark fast bebop jazz visuals, frantic ink-splash animation, midnight blue and black, rapid note cascades, rapid dynamic motion, sharp cuts and energy, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+      "duration": 20,
+      "ratio": "1280:768",
+      "watermark": false
+    },
+    "sd_video_params": {
+      "width": 1920,
+      "height": 1080,
+      "num_frames": 25,
+      "fps": 25,
+      "motion_bucket_id": 127,
+      "noise_aug_strength": 0.02
+    },
+    "genre": "Jazz",
+    "mood": "dark",
+    "tempo": "fast",
+    "bpm": 115
+  },
+  "jazz_energetic_slow.mp4": {
+    "prompt": "cinematic video loop, intimate jazz aesthetic, warm analogue film grain, soft lighting, energetic slow jazz visuals, 1950s Harlem street scene, warm amber and red, vintage neon signs, slow groove pulse, slow graceful motion, long exposure trails, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+    "negative_prompt": "text, watermark, logo, subtitles, talking heads, faces, photorealistic people, low quality, blurry, artifacts, static image, letterbox, black bars",
+    "runway_payload": {
+      "model": "gen3a_turbo",
+      "promptText": "cinematic video loop, intimate jazz aesthetic, warm analogue film grain, soft lighting, energetic slow jazz visuals, 1950s Harlem street scene, warm amber and red, vintage neon signs, slow groove pulse, slow graceful motion, long exposure trails, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+      "duration": 20,
+      "ratio": "1280:768",
+      "watermark": false
+    },
+    "sd_video_params": {
+      "width": 1920,
+      "height": 1080,
+      "num_frames": 25,
+      "fps": 25,
+      "motion_bucket_id": 127,
+      "noise_aug_strength": 0.02
+    },
+    "genre": "Jazz",
+    "mood": "energetic",
+    "tempo": "slow",
+    "bpm": 68
+  },
+  "jazz_energetic_medium.mp4": {
+    "prompt": "cinematic video loop, intimate jazz aesthetic, warm analogue film grain, soft lighting, energetic medium jazz visuals, swinging big band, Art Deco patterns, brass instruments glinting, warm stage lighting, steady rhythmic motion, smooth transitions, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+    "negative_prompt": "text, watermark, logo, subtitles, talking heads, faces, photorealistic people, low quality, blurry, artifacts, static image, letterbox, black bars",
+    "runway_payload": {
+      "model": "gen3a_turbo",
+      "promptText": "cinematic video loop, intimate jazz aesthetic, warm analogue film grain, soft lighting, energetic medium jazz visuals, swinging big band, Art Deco patterns, brass instruments glinting, warm stage lighting, steady rhythmic motion, smooth transitions, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+      "duration": 20,
+      "ratio": "1280:768",
+      "watermark": false
+    },
+    "sd_video_params": {
+      "width": 1920,
+      "height": 1080,
+      "num_frames": 25,
+      "fps": 25,
+      "motion_bucket_id": 127,
+      "noise_aug_strength": 0.02
+    },
+    "genre": "Jazz",
+    "mood": "energetic",
+    "tempo": "medium",
+    "bpm": 92
+  },
+  "jazz_energetic_fast.mp4": {
+    "prompt": "cinematic video loop, intimate jazz aesthetic, warm analogue film grain, soft lighting, energetic fast jazz visuals, bebop session energy, flying stave lines and notes, warm gold and orange palette, rapid dynamic motion, sharp cuts and energy, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+    "negative_prompt": "text, watermark, logo, subtitles, talking heads, faces, photorealistic people, low quality, blurry, artifacts, static image, letterbox, black bars",
+    "runway_payload": {
+      "model": "gen3a_turbo",
+      "promptText": "cinematic video loop, intimate jazz aesthetic, warm analogue film grain, soft lighting, energetic fast jazz visuals, bebop session energy, flying stave lines and notes, warm gold and orange palette, rapid dynamic motion, sharp cuts and energy, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+      "duration": 20,
+      "ratio": "1280:768",
+      "watermark": false
+    },
+    "sd_video_params": {
+      "width": 1920,
+      "height": 1080,
+      "num_frames": 25,
+      "fps": 25,
+      "motion_bucket_id": 127,
+      "noise_aug_strength": 0.02
+    },
+    "genre": "Jazz",
+    "mood": "energetic",
+    "tempo": "fast",
+    "bpm": 120
+  },
+  "jazz_calm_slow.mp4": {
+    "prompt": "cinematic video loop, intimate jazz aesthetic, warm analogue film grain, soft lighting, calm slow jazz visuals, Sunday morning café, piano keys in soft light, cream and dusty rose, gentle steam rising, slow graceful motion, long exposure trails, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+    "negative_prompt": "text, watermark, logo, subtitles, talking heads, faces, photorealistic people, low quality, blurry, artifacts, static image, letterbox, black bars",
+    "runway_payload": {
+      "model": "gen3a_turbo",
+      "promptText": "cinematic video loop, intimate jazz aesthetic, warm analogue film grain, soft lighting, calm slow jazz visuals, Sunday morning café, piano keys in soft light, cream and dusty rose, gentle steam rising, slow graceful motion, long exposure trails, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+      "duration": 20,
+      "ratio": "1280:768",
+      "watermark": false
+    },
+    "sd_video_params": {
+      "width": 1920,
+      "height": 1080,
+      "num_frames": 25,
+      "fps": 25,
+      "motion_bucket_id": 127,
+      "noise_aug_strength": 0.02
+    },
+    "genre": "Jazz",
+    "mood": "calm",
+    "tempo": "slow",
+    "bpm": 60
+  },
+  "jazz_calm_medium.mp4": {
+    "prompt": "cinematic video loop, intimate jazz aesthetic, warm analogue film grain, soft lighting, calm medium jazz visuals, autumn park scene, golden leaves drifting, muted earth tones, peaceful walking pace, steady rhythmic motion, smooth transitions, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+    "negative_prompt": "text, watermark, logo, subtitles, talking heads, faces, photorealistic people, low quality, blurry, artifacts, static image, letterbox, black bars",
+    "runway_payload": {
+      "model": "gen3a_turbo",
+      "promptText": "cinematic video loop, intimate jazz aesthetic, warm analogue film grain, soft lighting, calm medium jazz visuals, autumn park scene, golden leaves drifting, muted earth tones, peaceful walking pace, steady rhythmic motion, smooth transitions, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+      "duration": 20,
+      "ratio": "1280:768",
+      "watermark": false
+    },
+    "sd_video_params": {
+      "width": 1920,
+      "height": 1080,
+      "num_frames": 25,
+      "fps": 25,
+      "motion_bucket_id": 127,
+      "noise_aug_strength": 0.02
+    },
+    "genre": "Jazz",
+    "mood": "calm",
+    "tempo": "medium",
+    "bpm": 82
+  },
+  "jazz_calm_fast.mp4": {
+    "prompt": "cinematic video loop, intimate jazz aesthetic, warm analogue film grain, soft lighting, calm fast jazz visuals, bossa nova beach, flowing palm shadows, turquoise water, light breezy motion, rapid dynamic motion, sharp cuts and energy, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+    "negative_prompt": "text, watermark, logo, subtitles, talking heads, faces, photorealistic people, low quality, blurry, artifacts, static image, letterbox, black bars",
+    "runway_payload": {
+      "model": "gen3a_turbo",
+      "promptText": "cinematic video loop, intimate jazz aesthetic, warm analogue film grain, soft lighting, calm fast jazz visuals, bossa nova beach, flowing palm shadows, turquoise water, light breezy motion, rapid dynamic motion, sharp cuts and energy, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+      "duration": 20,
+      "ratio": "1280:768",
+      "watermark": false
+    },
+    "sd_video_params": {
+      "width": 1920,
+      "height": 1080,
+      "num_frames": 25,
+      "fps": 25,
+      "motion_bucket_id": 127,
+      "noise_aug_strength": 0.02
+    },
+    "genre": "Jazz",
+    "mood": "calm",
+    "tempo": "fast",
+    "bpm": 112
+  },
+  "jazz_euphoric_slow.mp4": {
+    "prompt": "cinematic video loop, intimate jazz aesthetic, warm analogue film grain, soft lighting, euphoric slow jazz visuals, New Orleans parade beginning, golden trumpet bell, warm evening light, anticipation building, slow graceful motion, long exposure trails, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+    "negative_prompt": "text, watermark, logo, subtitles, talking heads, faces, photorealistic people, low quality, blurry, artifacts, static image, letterbox, black bars",
+    "runway_payload": {
+      "model": "gen3a_turbo",
+      "promptText": "cinematic video loop, intimate jazz aesthetic, warm analogue film grain, soft lighting, euphoric slow jazz visuals, New Orleans parade beginning, golden trumpet bell, warm evening light, anticipation building, slow graceful motion, long exposure trails, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+      "duration": 20,
+      "ratio": "1280:768",
+      "watermark": false
+    },
+    "sd_video_params": {
+      "width": 1920,
+      "height": 1080,
+      "num_frames": 25,
+      "fps": 25,
+      "motion_bucket_id": 127,
+      "noise_aug_strength": 0.02
+    },
+    "genre": "Jazz",
+    "mood": "euphoric",
+    "tempo": "slow",
+    "bpm": 66
+  },
+  "jazz_euphoric_medium.mp4": {
+    "prompt": "cinematic video loop, intimate jazz aesthetic, warm analogue film grain, soft lighting, euphoric medium jazz visuals, second-line parade, bright brass horns, confetti, New Orleans street joy, steady rhythmic motion, smooth transitions, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+    "negative_prompt": "text, watermark, logo, subtitles, talking heads, faces, photorealistic people, low quality, blurry, artifacts, static image, letterbox, black bars",
+    "runway_payload": {
+      "model": "gen3a_turbo",
+      "promptText": "cinematic video loop, intimate jazz aesthetic, warm analogue film grain, soft lighting, euphoric medium jazz visuals, second-line parade, bright brass horns, confetti, New Orleans street joy, steady rhythmic motion, smooth transitions, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+      "duration": 20,
+      "ratio": "1280:768",
+      "watermark": false
+    },
+    "sd_video_params": {
+      "width": 1920,
+      "height": 1080,
+      "num_frames": 25,
+      "fps": 25,
+      "motion_bucket_id": 127,
+      "noise_aug_strength": 0.02
+    },
+    "genre": "Jazz",
+    "mood": "euphoric",
+    "tempo": "medium",
+    "bpm": 88
+  },
+  "jazz_euphoric_fast.mp4": {
+    "prompt": "cinematic video loop, intimate jazz aesthetic, warm analogue film grain, soft lighting, euphoric fast jazz visuals, Mardi Gras finale, exploding colour and brass, fast joyful crowd dance, golden streamers, rapid dynamic motion, sharp cuts and energy, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+    "negative_prompt": "text, watermark, logo, subtitles, talking heads, faces, photorealistic people, low quality, blurry, artifacts, static image, letterbox, black bars",
+    "runway_payload": {
+      "model": "gen3a_turbo",
+      "promptText": "cinematic video loop, intimate jazz aesthetic, warm analogue film grain, soft lighting, euphoric fast jazz visuals, Mardi Gras finale, exploding colour and brass, fast joyful crowd dance, golden streamers, rapid dynamic motion, sharp cuts and energy, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+      "duration": 20,
+      "ratio": "1280:768",
+      "watermark": false
+    },
+    "sd_video_params": {
+      "width": 1920,
+      "height": 1080,
+      "num_frames": 25,
+      "fps": 25,
+      "motion_bucket_id": 127,
+      "noise_aug_strength": 0.02
+    },
+    "genre": "Jazz",
+    "mood": "euphoric",
+    "tempo": "fast",
+    "bpm": 125
+  },
+  "edm_dark_slow.mp4": {
+    "prompt": "cinematic video loop, electronic dance music aesthetic, LED lighting, festival stage, dark slow EDM visuals, deep dubstep intro, slow digital decay, glitched black mirrors, sub-bass waveforms, slow graceful motion, long exposure trails, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+    "negative_prompt": "text, watermark, logo, subtitles, talking heads, faces, photorealistic people, low quality, blurry, artifacts, static image, letterbox, black bars",
+    "runway_payload": {
+      "model": "gen3a_turbo",
+      "promptText": "cinematic video loop, electronic dance music aesthetic, LED lighting, festival stage, dark slow EDM visuals, deep dubstep intro, slow digital decay, glitched black mirrors, sub-bass waveforms, slow graceful motion, long exposure trails, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+      "duration": 20,
+      "ratio": "1280:768",
+      "watermark": false
+    },
+    "sd_video_params": {
+      "width": 1920,
+      "height": 1080,
+      "num_frames": 25,
+      "fps": 25,
+      "motion_bucket_id": 127,
+      "noise_aug_strength": 0.02
+    },
+    "genre": "EDM",
+    "mood": "dark",
+    "tempo": "slow",
+    "bpm": 92
+  },
+  "edm_dark_medium.mp4": {
+    "prompt": "cinematic video loop, electronic dance music aesthetic, LED lighting, festival stage, dark medium EDM visuals, dystopian rave scene, deep bass pulses, purple UV light, industrial warehouse darkness, steady rhythmic motion, smooth transitions, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+    "negative_prompt": "text, watermark, logo, subtitles, talking heads, faces, photorealistic people, low quality, blurry, artifacts, static image, letterbox, black bars",
+    "runway_payload": {
+      "model": "gen3a_turbo",
+      "promptText": "cinematic video loop, electronic dance music aesthetic, LED lighting, festival stage, dark medium EDM visuals, dystopian rave scene, deep bass pulses, purple UV light, industrial warehouse darkness, steady rhythmic motion, smooth transitions, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+      "duration": 20,
+      "ratio": "1280:768",
+      "watermark": false
+    },
+    "sd_video_params": {
+      "width": 1920,
+      "height": 1080,
+      "num_frames": 25,
+      "fps": 25,
+      "motion_bucket_id": 127,
+      "noise_aug_strength": 0.02
+    },
+    "genre": "EDM",
+    "mood": "dark",
+    "tempo": "medium",
+    "bpm": 112
+  },
+  "edm_dark_fast.mp4": {
+    "prompt": "cinematic video loop, electronic dance music aesthetic, LED lighting, festival stage, dark fast EDM visuals, hard-hitting drops, strobing black and violet, aggressive laser grid, peak darkness energy, rapid dynamic motion, sharp cuts and energy, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+    "negative_prompt": "text, watermark, logo, subtitles, talking heads, faces, photorealistic people, low quality, blurry, artifacts, static image, letterbox, black bars",
+    "runway_payload": {
+      "model": "gen3a_turbo",
+      "promptText": "cinematic video loop, electronic dance music aesthetic, LED lighting, festival stage, dark fast EDM visuals, hard-hitting drops, strobing black and violet, aggressive laser grid, peak darkness energy, rapid dynamic motion, sharp cuts and energy, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+      "duration": 20,
+      "ratio": "1280:768",
+      "watermark": false
+    },
+    "sd_video_params": {
+      "width": 1920,
+      "height": 1080,
+      "num_frames": 25,
+      "fps": 25,
+      "motion_bucket_id": 127,
+      "noise_aug_strength": 0.02
+    },
+    "genre": "EDM",
+    "mood": "dark",
+    "tempo": "fast",
+    "bpm": 138
+  },
+  "edm_energetic_slow.mp4": {
+    "prompt": "cinematic video loop, electronic dance music aesthetic, LED lighting, festival stage, energetic slow EDM visuals, pre-drop build tension, rising synth lines, electric cyan gradients, crowd anticipation, slow graceful motion, long exposure trails, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+    "negative_prompt": "text, watermark, logo, subtitles, talking heads, faces, photorealistic people, low quality, blurry, artifacts, static image, letterbox, black bars",
+    "runway_payload": {
+      "model": "gen3a_turbo",
+      "promptText": "cinematic video loop, electronic dance music aesthetic, LED lighting, festival stage, energetic slow EDM visuals, pre-drop build tension, rising synth lines, electric cyan gradients, crowd anticipation, slow graceful motion, long exposure trails, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+      "duration": 20,
+      "ratio": "1280:768",
+      "watermark": false
+    },
+    "sd_video_params": {
+      "width": 1920,
+      "height": 1080,
+      "num_frames": 25,
+      "fps": 25,
+      "motion_bucket_id": 127,
+      "noise_aug_strength": 0.02
+    },
+    "genre": "EDM",
+    "mood": "energetic",
+    "tempo": "slow",
+    "bpm": 90
+  },
+  "edm_energetic_medium.mp4": {
+    "prompt": "cinematic video loop, electronic dance music aesthetic, LED lighting, festival stage, energetic medium EDM visuals, festival mid-set energy, bright LED walls, pulsing crowd, green and white lasers, steady rhythmic motion, smooth transitions, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+    "negative_prompt": "text, watermark, logo, subtitles, talking heads, faces, photorealistic people, low quality, blurry, artifacts, static image, letterbox, black bars",
+    "runway_payload": {
+      "model": "gen3a_turbo",
+      "promptText": "cinematic video loop, electronic dance music aesthetic, LED lighting, festival stage, energetic medium EDM visuals, festival mid-set energy, bright LED walls, pulsing crowd, green and white lasers, steady rhythmic motion, smooth transitions, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+      "duration": 20,
+      "ratio": "1280:768",
+      "watermark": false
+    },
+    "sd_video_params": {
+      "width": 1920,
+      "height": 1080,
+      "num_frames": 25,
+      "fps": 25,
+      "motion_bucket_id": 127,
+      "noise_aug_strength": 0.02
+    },
+    "genre": "EDM",
+    "mood": "energetic",
+    "tempo": "medium",
+    "bpm": 118
+  },
+  "edm_energetic_fast.mp4": {
+    "prompt": "cinematic video loop, electronic dance music aesthetic, LED lighting, festival stage, high-energy fast EDM visuals, full-on festival drop, pyrotechnics, rapid LED colour changes, crowd frenzy, rapid dynamic motion, sharp cuts and energy, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+    "negative_prompt": "text, watermark, logo, subtitles, talking heads, faces, photorealistic people, low quality, blurry, artifacts, static image, letterbox, black bars",
+    "runway_payload": {
+      "model": "gen3a_turbo",
+      "promptText": "cinematic video loop, electronic dance music aesthetic, LED lighting, festival stage, high-energy fast EDM visuals, full-on festival drop, pyrotechnics, rapid LED colour changes, crowd frenzy, rapid dynamic motion, sharp cuts and energy, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+      "duration": 20,
+      "ratio": "1280:768",
+      "watermark": false
+    },
+    "sd_video_params": {
+      "width": 1920,
+      "height": 1080,
+      "num_frames": 25,
+      "fps": 25,
+      "motion_bucket_id": 127,
+      "noise_aug_strength": 0.02
+    },
+    "genre": "EDM",
+    "mood": "energetic",
+    "tempo": "fast",
+    "bpm": 135
+  },
+  "edm_calm_slow.mp4": {
+    "prompt": "cinematic video loop, electronic dance music aesthetic, LED lighting, festival stage, calm slow EDM visuals, chillout set opening, slow morphing nebula clouds, pastel synth waves, ambient drift, slow graceful motion, long exposure trails, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+    "negative_prompt": "text, watermark, logo, subtitles, talking heads, faces, photorealistic people, low quality, blurry, artifacts, static image, letterbox, black bars",
+    "runway_payload": {
+      "model": "gen3a_turbo",
+      "promptText": "cinematic video loop, electronic dance music aesthetic, LED lighting, festival stage, calm slow EDM visuals, chillout set opening, slow morphing nebula clouds, pastel synth waves, ambient drift, slow graceful motion, long exposure trails, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+      "duration": 20,
+      "ratio": "1280:768",
+      "watermark": false
+    },
+    "sd_video_params": {
+      "width": 1920,
+      "height": 1080,
+      "num_frames": 25,
+      "fps": 25,
+      "motion_bucket_id": 127,
+      "noise_aug_strength": 0.02
+    },
+    "genre": "EDM",
+    "mood": "calm",
+    "tempo": "slow",
+    "bpm": 95
+  },
+  "edm_calm_medium.mp4": {
+    "prompt": "cinematic video loop, electronic dance music aesthetic, LED lighting, festival stage, calm medium EDM visuals, progressive trance flow, sweeping atmospheric synths, soft blue aurora visuals, steady rhythmic motion, smooth transitions, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+    "negative_prompt": "text, watermark, logo, subtitles, talking heads, faces, photorealistic people, low quality, blurry, artifacts, static image, letterbox, black bars",
+    "runway_payload": {
+      "model": "gen3a_turbo",
+      "promptText": "cinematic video loop, electronic dance music aesthetic, LED lighting, festival stage, calm medium EDM visuals, progressive trance flow, sweeping atmospheric synths, soft blue aurora visuals, steady rhythmic motion, smooth transitions, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+      "duration": 20,
+      "ratio": "1280:768",
+      "watermark": false
+    },
+    "sd_video_params": {
+      "width": 1920,
+      "height": 1080,
+      "num_frames": 25,
+      "fps": 25,
+      "motion_bucket_id": 127,
+      "noise_aug_strength": 0.02
+    },
+    "genre": "EDM",
+    "mood": "calm",
+    "tempo": "medium",
+    "bpm": 115
+  },
+  "edm_calm_fast.mp4": {
+    "prompt": "cinematic video loop, electronic dance music aesthetic, LED lighting, festival stage, calm fast EDM visuals, uplifting trance at peak, soaring melodic lines, white and gold light streaks, sky ascent, rapid dynamic motion, sharp cuts and energy, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+    "negative_prompt": "text, watermark, logo, subtitles, talking heads, faces, photorealistic people, low quality, blurry, artifacts, static image, letterbox, black bars",
+    "runway_payload": {
+      "model": "gen3a_turbo",
+      "promptText": "cinematic video loop, electronic dance music aesthetic, LED lighting, festival stage, calm fast EDM visuals, uplifting trance at peak, soaring melodic lines, white and gold light streaks, sky ascent, rapid dynamic motion, sharp cuts and energy, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+      "duration": 20,
+      "ratio": "1280:768",
+      "watermark": false
+    },
+    "sd_video_params": {
+      "width": 1920,
+      "height": 1080,
+      "num_frames": 25,
+      "fps": 25,
+      "motion_bucket_id": 127,
+      "noise_aug_strength": 0.02
+    },
+    "genre": "EDM",
+    "mood": "calm",
+    "tempo": "fast",
+    "bpm": 130
+  },
+  "edm_euphoric_slow.mp4": {
+    "prompt": "cinematic video loop, electronic dance music aesthetic, LED lighting, festival stage, euphoric slow EDM visuals, emotional outro, rising sun over festival crowd, rainbow lens flares, golden hour, slow graceful motion, long exposure trails, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+    "negative_prompt": "text, watermark, logo, subtitles, talking heads, faces, photorealistic people, low quality, blurry, artifacts, static image, letterbox, black bars",
+    "runway_payload": {
+      "model": "gen3a_turbo",
+      "promptText": "cinematic video loop, electronic dance music aesthetic, LED lighting, festival stage, euphoric slow EDM visuals, emotional outro, rising sun over festival crowd, rainbow lens flares, golden hour, slow graceful motion, long exposure trails, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+      "duration": 20,
+      "ratio": "1280:768",
+      "watermark": false
+    },
+    "sd_video_params": {
+      "width": 1920,
+      "height": 1080,
+      "num_frames": 25,
+      "fps": 25,
+      "motion_bucket_id": 127,
+      "noise_aug_strength": 0.02
+    },
+    "genre": "EDM",
+    "mood": "euphoric",
+    "tempo": "slow",
+    "bpm": 93
+  },
+  "edm_euphoric_medium.mp4": {
+    "prompt": "cinematic video loop, electronic dance music aesthetic, LED lighting, festival stage, euphoric medium EDM visuals, festival main stage magic, arms raised crowd, colourful confetti waterfall, peak emotion, steady rhythmic motion, smooth transitions, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+    "negative_prompt": "text, watermark, logo, subtitles, talking heads, faces, photorealistic people, low quality, blurry, artifacts, static image, letterbox, black bars",
+    "runway_payload": {
+      "model": "gen3a_turbo",
+      "promptText": "cinematic video loop, electronic dance music aesthetic, LED lighting, festival stage, euphoric medium EDM visuals, festival main stage magic, arms raised crowd, colourful confetti waterfall, peak emotion, steady rhythmic motion, smooth transitions, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+      "duration": 20,
+      "ratio": "1280:768",
+      "watermark": false
+    },
+    "sd_video_params": {
+      "width": 1920,
+      "height": 1080,
+      "num_frames": 25,
+      "fps": 25,
+      "motion_bucket_id": 127,
+      "noise_aug_strength": 0.02
+    },
+    "genre": "EDM",
+    "mood": "euphoric",
+    "tempo": "medium",
+    "bpm": 120
+  },
+  "edm_euphoric_fast.mp4": {
+    "prompt": "cinematic video loop, electronic dance music aesthetic, LED lighting, festival stage, euphoric peak EDM visuals, massive festival climax, full rainbow laser show, crowd explosion, pure ecstasy light, rapid dynamic motion, sharp cuts and energy, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+    "negative_prompt": "text, watermark, logo, subtitles, talking heads, faces, photorealistic people, low quality, blurry, artifacts, static image, letterbox, black bars",
+    "runway_payload": {
+      "model": "gen3a_turbo",
+      "promptText": "cinematic video loop, electronic dance music aesthetic, LED lighting, festival stage, euphoric peak EDM visuals, massive festival climax, full rainbow laser show, crowd explosion, pure ecstasy light, rapid dynamic motion, sharp cuts and energy, seamless loop, 4K resolution, professional cinematography, no camera shake, smooth motion, perfect for projection mapping",
+      "duration": 20,
+      "ratio": "1280:768",
+      "watermark": false
+    },
+    "sd_video_params": {
+      "width": 1920,
+      "height": 1080,
+      "num_frames": 25,
+      "fps": 25,
+      "motion_bucket_id": 127,
+      "noise_aug_strength": 0.02
+    },
+    "genre": "EDM",
+    "mood": "euphoric",
+    "tempo": "fast",
+    "bpm": 140
+  }
+}

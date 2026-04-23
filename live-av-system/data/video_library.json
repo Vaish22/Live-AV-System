@@ -1,0 +1,434 @@
+[
+  {
+    "filename": "techno_dark_slow.mp4",
+    "genre": "Techno",
+    "mood": "dark",
+    "tempo": "slow",
+    "bpm": 85,
+    "duration": 20,
+    "source_prompt": "dark minimal techno visuals, slow brooding movement, deep shadows, industrial concrete textures, low red lighting"
+  },
+  {
+    "filename": "techno_dark_medium.mp4",
+    "genre": "Techno",
+    "mood": "dark",
+    "tempo": "medium",
+    "bpm": 110,
+    "duration": 20,
+    "source_prompt": "dark techno visuals, pulsing mechanical rhythms, medium pace, metallic surfaces, monochrome strobes"
+  },
+  {
+    "filename": "techno_dark_fast.mp4",
+    "genre": "Techno",
+    "mood": "dark",
+    "tempo": "fast",
+    "bpm": 145,
+    "duration": 20,
+    "source_prompt": "dark high-energy techno visuals, rapid strobing, industrial chaos, black and red palette, fast hypnotic geometry"
+  },
+  {
+    "filename": "techno_energetic_slow.mp4",
+    "genre": "Techno",
+    "mood": "energetic",
+    "tempo": "slow",
+    "bpm": 88,
+    "duration": 20,
+    "source_prompt": "energetic minimal techno visuals, slow building tension, neon grid lines, electric blue on black"
+  },
+  {
+    "filename": "techno_energetic_medium.mp4",
+    "genre": "Techno",
+    "mood": "energetic",
+    "tempo": "medium",
+    "bpm": 115,
+    "duration": 20,
+    "source_prompt": "energetic techno visuals, electric arcs and sparks, medium pace rhythmic cuts, cyan and magenta neon"
+  },
+  {
+    "filename": "techno_energetic_fast.mp4",
+    "genre": "Techno",
+    "mood": "energetic",
+    "tempo": "fast",
+    "bpm": 140,
+    "duration": 20,
+    "source_prompt": "high-energy techno visuals, rapid geometric explosions, 140 BPM flashes, electric white on black"
+  },
+  {
+    "filename": "techno_calm_slow.mp4",
+    "genre": "Techno",
+    "mood": "calm",
+    "tempo": "slow",
+    "bpm": 80,
+    "duration": 20,
+    "source_prompt": "calm minimal techno visuals, slow drifting waveforms, deep blue fluid motion, meditative patterns"
+  },
+  {
+    "filename": "techno_calm_medium.mp4",
+    "genre": "Techno",
+    "mood": "calm",
+    "tempo": "medium",
+    "bpm": 108,
+    "duration": 20,
+    "source_prompt": "calm techno visuals, steady pulsing rings, teal gradient backgrounds, hypnotic looping fractals"
+  },
+  {
+    "filename": "techno_calm_fast.mp4",
+    "genre": "Techno",
+    "mood": "calm",
+    "tempo": "fast",
+    "bpm": 132,
+    "duration": 20,
+    "source_prompt": "calm fast techno visuals, smooth rapid motion trails, ocean blue palette, flowing geometries"
+  },
+  {
+    "filename": "techno_euphoric_slow.mp4",
+    "genre": "Techno",
+    "mood": "euphoric",
+    "tempo": "slow",
+    "bpm": 86,
+    "duration": 20,
+    "source_prompt": "euphoric minimal techno visuals, slow blooming light orbs, rainbow prismatic effects, gentle pulsing"
+  },
+  {
+    "filename": "techno_euphoric_medium.mp4",
+    "genre": "Techno",
+    "mood": "euphoric",
+    "tempo": "medium",
+    "bpm": 118,
+    "duration": 20,
+    "source_prompt": "euphoric techno visuals, medium-pace light tunnel, spectrum colour wash, uplifting beam sweeps"
+  },
+  {
+    "filename": "techno_euphoric_fast.mp4",
+    "genre": "Techno",
+    "mood": "euphoric",
+    "tempo": "fast",
+    "bpm": 148,
+    "duration": 20,
+    "source_prompt": "euphoric peak-time techno visuals, fast laser grids, rainbow confetti particles, ecstatic colour explosion"
+  },
+  {
+    "filename": "bollywood_dark_slow.mp4",
+    "genre": "Bollywood",
+    "mood": "dark",
+    "tempo": "slow",
+    "bpm": 68,
+    "duration": 20,
+    "source_prompt": "dark Bollywood visuals, slow melancholic ghazal mood, deep indigo and burgundy silhouettes, oil-lamp glow"
+  },
+  {
+    "filename": "bollywood_dark_medium.mp4",
+    "genre": "Bollywood",
+    "mood": "dark",
+    "tempo": "medium",
+    "bpm": 95,
+    "duration": 20,
+    "source_prompt": "dark Bollywood visuals, brooding medium-tempo drama, crimson drapery, intense eye close-ups, shadow play"
+  },
+  {
+    "filename": "bollywood_dark_fast.mp4",
+    "genre": "Bollywood",
+    "mood": "dark",
+    "tempo": "fast",
+    "bpm": 128,
+    "duration": 20,
+    "source_prompt": "dark fast Bollywood visuals, intense action-sequence energy, deep red and black palette, rapid cuts"
+  },
+  {
+    "filename": "bollywood_energetic_slow.mp4",
+    "genre": "Bollywood",
+    "mood": "energetic",
+    "tempo": "slow",
+    "bpm": 72,
+    "duration": 20,
+    "source_prompt": "energetic Bollywood visuals, slow vibrant dance pose, golden marigold garlands, bright sari fabrics swirling"
+  },
+  {
+    "filename": "bollywood_energetic_medium.mp4",
+    "genre": "Bollywood",
+    "mood": "energetic",
+    "tempo": "medium",
+    "bpm": 100,
+    "duration": 20,
+    "source_prompt": "energetic Bollywood dance visuals, medium-tempo choreography, bright pink and orange palette, festive crowd energy"
+  },
+  {
+    "filename": "bollywood_energetic_fast.mp4",
+    "genre": "Bollywood",
+    "mood": "energetic",
+    "tempo": "fast",
+    "bpm": 130,
+    "duration": 20,
+    "source_prompt": "high-energy Bollywood item number visuals, fast bhangra moves, electric yellow and cyan costume, rapid crowd cuts"
+  },
+  {
+    "filename": "bollywood_calm_slow.mp4",
+    "genre": "Bollywood",
+    "mood": "calm",
+    "tempo": "slow",
+    "bpm": 65,
+    "duration": 20,
+    "source_prompt": "calm Bollywood visuals, slow romantic scene, misty Himalayan landscape, soft sitar ambience, pastel dawn colours"
+  },
+  {
+    "filename": "bollywood_calm_medium.mp4",
+    "genre": "Bollywood",
+    "mood": "calm",
+    "tempo": "medium",
+    "bpm": 90,
+    "duration": 20,
+    "source_prompt": "calm Bollywood visuals, medium-tempo classical raga, lotus flowers on water, soft gold and green palette"
+  },
+  {
+    "filename": "bollywood_calm_fast.mp4",
+    "genre": "Bollywood",
+    "mood": "calm",
+    "tempo": "fast",
+    "bpm": 122,
+    "duration": 20,
+    "source_prompt": "calm fast Bollywood visuals, flowing silk scarves in wind, fluid dance motion, sky blue and white"
+  },
+  {
+    "filename": "bollywood_euphoric_slow.mp4",
+    "genre": "Bollywood",
+    "mood": "euphoric",
+    "tempo": "slow",
+    "bpm": 70,
+    "duration": 20,
+    "source_prompt": "euphoric Bollywood visuals, slow celebration, wedding fireworks, gold and saffron burst, joyful crowd"
+  },
+  {
+    "filename": "bollywood_euphoric_medium.mp4",
+    "genre": "Bollywood",
+    "mood": "euphoric",
+    "tempo": "medium",
+    "bpm": 105,
+    "duration": 20,
+    "source_prompt": "euphoric Bollywood dance party visuals, medium-tempo dandiya, circular colour spirals, celebratory crowd energy"
+  },
+  {
+    "filename": "bollywood_euphoric_fast.mp4",
+    "genre": "Bollywood",
+    "mood": "euphoric",
+    "tempo": "fast",
+    "bpm": 135,
+    "duration": 20,
+    "source_prompt": "euphoric peak Bollywood visuals, fast festive beats, holi colour powder explosion, rainbow crowd, pure joy"
+  },
+  {
+    "filename": "jazz_dark_slow.mp4",
+    "genre": "Jazz",
+    "mood": "dark",
+    "tempo": "slow",
+    "bpm": 62,
+    "duration": 20,
+    "source_prompt": "dark slow jazz visuals, late-night smoky club, single spotlight on saxophone, deep blue smoke tendrils"
+  },
+  {
+    "filename": "jazz_dark_medium.mp4",
+    "genre": "Jazz",
+    "mood": "dark",
+    "tempo": "medium",
+    "bpm": 85,
+    "duration": 20,
+    "source_prompt": "dark medium jazz visuals, noir detective mood, rain on windows, amber lamplight, shadowy upright bass silhouette"
+  },
+  {
+    "filename": "jazz_dark_fast.mp4",
+    "genre": "Jazz",
+    "mood": "dark",
+    "tempo": "fast",
+    "bpm": 115,
+    "duration": 20,
+    "source_prompt": "dark fast bebop jazz visuals, frantic ink-splash animation, midnight blue and black, rapid note cascades"
+  },
+  {
+    "filename": "jazz_energetic_slow.mp4",
+    "genre": "Jazz",
+    "mood": "energetic",
+    "tempo": "slow",
+    "bpm": 68,
+    "duration": 20,
+    "source_prompt": "energetic slow jazz visuals, 1950s Harlem street scene, warm amber and red, vintage neon signs, slow groove pulse"
+  },
+  {
+    "filename": "jazz_energetic_medium.mp4",
+    "genre": "Jazz",
+    "mood": "energetic",
+    "tempo": "medium",
+    "bpm": 92,
+    "duration": 20,
+    "source_prompt": "energetic medium jazz visuals, swinging big band, Art Deco patterns, brass instruments glinting, warm stage lighting"
+  },
+  {
+    "filename": "jazz_energetic_fast.mp4",
+    "genre": "Jazz",
+    "mood": "energetic",
+    "tempo": "fast",
+    "bpm": 120,
+    "duration": 20,
+    "source_prompt": "energetic fast jazz visuals, bebop session energy, flying stave lines and notes, warm gold and orange palette"
+  },
+  {
+    "filename": "jazz_calm_slow.mp4",
+    "genre": "Jazz",
+    "mood": "calm",
+    "tempo": "slow",
+    "bpm": 60,
+    "duration": 20,
+    "source_prompt": "calm slow jazz visuals, Sunday morning café, piano keys in soft light, cream and dusty rose, gentle steam rising"
+  },
+  {
+    "filename": "jazz_calm_medium.mp4",
+    "genre": "Jazz",
+    "mood": "calm",
+    "tempo": "medium",
+    "bpm": 82,
+    "duration": 20,
+    "source_prompt": "calm medium jazz visuals, autumn park scene, golden leaves drifting, muted earth tones, peaceful walking pace"
+  },
+  {
+    "filename": "jazz_calm_fast.mp4",
+    "genre": "Jazz",
+    "mood": "calm",
+    "tempo": "fast",
+    "bpm": 112,
+    "duration": 20,
+    "source_prompt": "calm fast jazz visuals, bossa nova beach, flowing palm shadows, turquoise water, light breezy motion"
+  },
+  {
+    "filename": "jazz_euphoric_slow.mp4",
+    "genre": "Jazz",
+    "mood": "euphoric",
+    "tempo": "slow",
+    "bpm": 66,
+    "duration": 20,
+    "source_prompt": "euphoric slow jazz visuals, New Orleans parade beginning, golden trumpet bell, warm evening light, anticipation building"
+  },
+  {
+    "filename": "jazz_euphoric_medium.mp4",
+    "genre": "Jazz",
+    "mood": "euphoric",
+    "tempo": "medium",
+    "bpm": 88,
+    "duration": 20,
+    "source_prompt": "euphoric medium jazz visuals, second-line parade, bright brass horns, confetti, New Orleans street joy"
+  },
+  {
+    "filename": "jazz_euphoric_fast.mp4",
+    "genre": "Jazz",
+    "mood": "euphoric",
+    "tempo": "fast",
+    "bpm": 125,
+    "duration": 20,
+    "source_prompt": "euphoric fast jazz visuals, Mardi Gras finale, exploding colour and brass, fast joyful crowd dance, golden streamers"
+  },
+  {
+    "filename": "edm_dark_slow.mp4",
+    "genre": "EDM",
+    "mood": "dark",
+    "tempo": "slow",
+    "bpm": 92,
+    "duration": 20,
+    "source_prompt": "dark slow EDM visuals, deep dubstep intro, slow digital decay, glitched black mirrors, sub-bass waveforms"
+  },
+  {
+    "filename": "edm_dark_medium.mp4",
+    "genre": "EDM",
+    "mood": "dark",
+    "tempo": "medium",
+    "bpm": 112,
+    "duration": 20,
+    "source_prompt": "dark medium EDM visuals, dystopian rave scene, deep bass pulses, purple UV light, industrial warehouse darkness"
+  },
+  {
+    "filename": "edm_dark_fast.mp4",
+    "genre": "EDM",
+    "mood": "dark",
+    "tempo": "fast",
+    "bpm": 138,
+    "duration": 20,
+    "source_prompt": "dark fast EDM visuals, hard-hitting drops, strobing black and violet, aggressive laser grid, peak darkness energy"
+  },
+  {
+    "filename": "edm_energetic_slow.mp4",
+    "genre": "EDM",
+    "mood": "energetic",
+    "tempo": "slow",
+    "bpm": 90,
+    "duration": 20,
+    "source_prompt": "energetic slow EDM visuals, pre-drop build tension, rising synth lines, electric cyan gradients, crowd anticipation"
+  },
+  {
+    "filename": "edm_energetic_medium.mp4",
+    "genre": "EDM",
+    "mood": "energetic",
+    "tempo": "medium",
+    "bpm": 118,
+    "duration": 20,
+    "source_prompt": "energetic medium EDM visuals, festival mid-set energy, bright LED walls, pulsing crowd, green and white lasers"
+  },
+  {
+    "filename": "edm_energetic_fast.mp4",
+    "genre": "EDM",
+    "mood": "energetic",
+    "tempo": "fast",
+    "bpm": 135,
+    "duration": 20,
+    "source_prompt": "high-energy fast EDM visuals, full-on festival drop, pyrotechnics, rapid LED colour changes, crowd frenzy"
+  },
+  {
+    "filename": "edm_calm_slow.mp4",
+    "genre": "EDM",
+    "mood": "calm",
+    "tempo": "slow",
+    "bpm": 95,
+    "duration": 20,
+    "source_prompt": "calm slow EDM visuals, chillout set opening, slow morphing nebula clouds, pastel synth waves, ambient drift"
+  },
+  {
+    "filename": "edm_calm_medium.mp4",
+    "genre": "EDM",
+    "mood": "calm",
+    "tempo": "medium",
+    "bpm": 115,
+    "duration": 20,
+    "source_prompt": "calm medium EDM visuals, progressive trance flow, sweeping atmospheric synths, soft blue aurora visuals"
+  },
+  {
+    "filename": "edm_calm_fast.mp4",
+    "genre": "EDM",
+    "mood": "calm",
+    "tempo": "fast",
+    "bpm": 130,
+    "duration": 20,
+    "source_prompt": "calm fast EDM visuals, uplifting trance at peak, soaring melodic lines, white and gold light streaks, sky ascent"
+  },
+  {
+    "filename": "edm_euphoric_slow.mp4",
+    "genre": "EDM",
+    "mood": "euphoric",
+    "tempo": "slow",
+    "bpm": 93,
+    "duration": 20,
+    "source_prompt": "euphoric slow EDM visuals, emotional outro, rising sun over festival crowd, rainbow lens flares, golden hour"
+  },
+  {
+    "filename": "edm_euphoric_medium.mp4",
+    "genre": "EDM",
+    "mood": "euphoric",
+    "tempo": "medium",
+    "bpm": 120,
+    "duration": 20,
+    "source_prompt": "euphoric medium EDM visuals, festival main stage magic, arms raised crowd, colourful confetti waterfall, peak emotion"
+  },
+  {
+    "filename": "edm_euphoric_fast.mp4",
+    "genre": "EDM",
+    "mood": "euphoric",
+    "tempo": "fast",
+    "bpm": 140,
+    "duration": 20,
+    "source_prompt": "euphoric peak EDM visuals, massive festival climax, full rainbow laser show, crowd explosion, pure ecstasy light"
+  }
+]

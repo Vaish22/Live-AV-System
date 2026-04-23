@@ -1,0 +1,17 @@
+torch>=2.0.0
+torchaudio>=2.0.0
+transformers>=4.30.0
+librosa>=0.10.0
+numpy>=1.24.0
+python-dotenv>=1.0.0
+
+# Dashboard — FastAPI + WebSocket server
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+websockets>=12.0
+
+# NDI hardware support (optional — requires cmake to build)
+# Install only if you have a real NDI audio source:
+#   brew install cmake && pip install ndi-python
+# The system runs in mock/fallback mode without it.
+# ndi-python>=1.0.0
